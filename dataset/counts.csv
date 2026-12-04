@@ -1,0 +1,10 @@
+﻿code,product,in_app,train,val,test,total
+obj01,Tallador de Hollenback (n.º 3),True,61,62,60,183
+obj02,Espátula para cera n.º 7 (tipo Lecron),True,60,60,60,180
+obj03,Espátula para resina compuesta (titanio dorado),True,61,61,61,183
+obj04,Pinza perforadora de dique de goma (Ainsworth),True,60,60,60,180
+obj05,Pinza portagrapas (Palmer / Brewer),False,0,61,61,122
+obj06,Fórceps dental de extracción (n.º 150 / Universal superior),True,60,60,61,181
+obj07,,False,0,0,61,61
+obj08,,False,0,0,61,61
+total,,,302,364,485,1151

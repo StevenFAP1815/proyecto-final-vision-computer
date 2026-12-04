@@ -97,6 +97,37 @@ python scripts/extract_frames.py --videos-dir <carpeta de los videos>
 - **Salida:** `data/frames/{split}/{code}/{video}_fNNNN.jpg`. Esta carpeta no se incluye en el repositorio; se regenera con el script.
 - **Objetos desconocidos:** los videos de obj05 de la sesión A no se extraen, para que el modelo no vea nunca este objeto durante el entrenamiento.
 
+## División y conteo
+
+```
+python scripts/check_dataset.py
+```
+
+El script comprueba que no haya fuga de datos entre particiones y escribe `dataset/counts.csv`. Termina con error si alguna comprobación falla:
+
+1. Cada fotograma pertenece a un video de `labels.csv` y está en la carpeta de su partición y su código.
+2. Los fotogramas de un mismo video están en una sola partición.
+3. Cada condición de captura (sesión) alimenta una sola partición.
+4. Ningún objeto desconocido aparece en entrenamiento.
+5. Ninguna imagen idéntica (mismo hash MD5) aparece en dos particiones.
+6. Cada clase de la aplicación tiene al menos 30 fotogramas en cada partición.
+
+Para comprobar que el script detecta errores, se copió un fotograma de entrenamiento a prueba y uno de obj05 a entrenamiento. Las comprobaciones 1, 2, 4 y 5 reportaron ambos casos.
+
+| Código | Instrumento | En la app | Entrenamiento | Validación | Prueba | Total |
+|---|---|---|---:|---:|---:|---:|
+| obj01 | Tallador de Hollenback n.º 3 | Sí | 61 | 62 | 60 | 183 |
+| obj02 | Espátula para cera n.º 7 | Sí | 60 | 60 | 60 | 180 |
+| obj03 | Espátula para resina compuesta | Sí | 61 | 61 | 61 | 183 |
+| obj04 | Pinza perforadora de dique | Sí | 60 | 60 | 60 | 180 |
+| obj05 | Pinza portagrapas | No | 0 | 61 | 61 | 122 |
+| obj06 | Fórceps de extracción n.º 150 | Sí | 60 | 60 | 61 | 181 |
+| obj07 | Arco de Young | No | 0 | 0 | 61 | 61 |
+| obj08 | Explorador n.º 23 | No | 0 | 0 | 61 | 61 |
+| **Total** | | | **302** | **364** | **485** | **1151** |
+
+Las cinco clases de la aplicación están equilibradas: entre 60 y 62 imágenes por partición.
+
 ## Limitaciones conocidas
 
 1. **Luz y fondo cambian a la vez entre sesiones.** No se puede separar el efecto de la iluminación del efecto del fondo.
