@@ -1,0 +1,92 @@
+{
+  "test_known_images": 302,
+  "closed_set": {
+    "accuracy": 0.7848,
+    "f1_macro": 0.7847,
+    "per_class": {
+      "obj01": {
+        "precision": 0.7674418604651163,
+        "recall": 0.55,
+        "f1-score": 0.6407766990291263,
+        "support": 60.0
+      },
+      "obj02": {
+        "precision": 0.6142857142857143,
+        "recall": 0.7166666666666667,
+        "f1-score": 0.6615384615384615,
+        "support": 60.0
+      },
+      "obj03": {
+        "precision": 0.7,
+        "recall": 0.9180327868852459,
+        "f1-score": 0.7943262411347518,
+        "support": 61.0
+      },
+      "obj04": {
+        "precision": 1.0,
+        "recall": 0.8666666666666667,
+        "f1-score": 0.9285714285714286,
+        "support": 60.0
+      },
+      "obj06": {
+        "precision": 0.9298245614035088,
+        "recall": 0.8688524590163934,
+        "f1-score": 0.8983050847457628,
+        "support": 61.0
+      },
+      "accuracy": 0.7847682119205298,
+      "macro avg": {
+        "precision": 0.8023104272308679,
+        "recall": 0.7840437158469945,
+        "f1-score": 0.7847035830039063,
+        "support": 302.0
+      },
+      "weighted avg": {
+        "precision": 0.8023938832141188,
+        "recall": 0.7847682119205298,
+        "f1-score": 0.7851116100233523,
+        "support": 302.0
+      }
+    },
+    "accuracy_by_orientation": {
+      "plano": 0.8477,
+      "vert": 0.7219
+    }
+  },
+  "with_threshold": {
+    "threshold": 0.82,
+    "accuracy": 0.4172,
+    "f1_macro": 0.5283,
+    "accepted_rate": 0.4238,
+    "accuracy_among_accepted": 0.9844
+  },
+  "unknown_rejection": {
+    "obj05": {
+      "images": 61,
+      "rejection_rate": 0.1803,
+      "accepted_as": {
+        "obj04": 50
+      }
+    },
+    "obj07": {
+      "images": 61,
+      "rejection_rate": 0.4918,
+      "accepted_as": {
+        "obj01": 1,
+        "obj02": 21,
+        "obj04": 9
+      }
+    },
+    "obj08": {
+      "images": 61,
+      "rejection_rate": 0.7213,
+      "accepted_as": {
+        "obj02": 17
+      }
+    },
+    "all_unknown": {
+      "images": 183,
+      "rejection_rate": 0.4645
+    }
+  }
+}

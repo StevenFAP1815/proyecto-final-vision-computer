@@ -1,0 +1,11 @@
+code,orientation,images,accuracy_closed_set
+obj01,plano,30,0.6667
+obj01,vert,30,0.4333
+obj02,plano,30,0.6667
+obj02,vert,30,0.7667
+obj03,plano,30,1.0
+obj03,vert,31,0.8387
+obj04,plano,30,0.9333
+obj04,vert,30,0.8
+obj06,plano,31,0.9677
+obj06,vert,30,0.7667

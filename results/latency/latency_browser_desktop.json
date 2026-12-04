@@ -1,0 +1,9 @@
+{
+  "device": "Chrome headless (escritorio), Intel i5-1135G7",
+  "runtime": "ONNX Runtime Web 1.20.1 (WebAssembly)",
+  "runs": 40,
+  "first_run_ms": 94,
+  "median_ms": 52,
+  "p95_ms": 65,
+  "max_ms": 66
+}

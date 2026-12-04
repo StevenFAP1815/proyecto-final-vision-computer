@@ -1,0 +1,20 @@
+{
+  "method": "MobileNetV3-Large ImageNet (sin ajuste) + similitud coseno a centroides de entrenamiento",
+  "threshold": 0.67,
+  "validation_score_at_threshold": 0.5116,
+  "validation_accuracy_without_threshold": 0.4884,
+  "test_closed_set": {
+    "accuracy": 0.6258,
+    "f1_macro": 0.6294
+  },
+  "test_with_threshold": {
+    "accuracy": 0.1755,
+    "accepted_rate": 0.2715
+  },
+  "test_unknown_rejection": {
+    "obj05": 0.6066,
+    "obj07": 0.541,
+    "obj08": 0.5082,
+    "all_unknown": 0.5519
+  }
+}

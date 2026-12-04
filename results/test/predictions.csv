@@ -1,0 +1,486 @@
+frame,code,orientation,argmax,confidence,decision,p_obj01,p_obj02,p_obj03,p_obj04,p_obj06
+obj01_test_nat-blanco_plano_v1_f0001.jpg,obj01,plano,obj01,0.5281,no reconocido,0.5281,0.0095,0.438,0.0004,0.0239
+obj01_test_nat-blanco_plano_v1_f0002.jpg,obj01,plano,obj01,0.7637,no reconocido,0.7637,0.055,0.1805,0.0002,0.0006
+obj01_test_nat-blanco_plano_v1_f0003.jpg,obj01,plano,obj01,0.8265,obj01,0.8265,0.0184,0.1468,0.0004,0.0078
+obj01_test_nat-blanco_plano_v1_f0004.jpg,obj01,plano,obj01,0.8598,obj01,0.8598,0.0116,0.1227,0.0002,0.0057
+obj01_test_nat-blanco_plano_v1_f0005.jpg,obj01,plano,obj01,0.7638,no reconocido,0.7638,0.0569,0.1733,0.0004,0.0055
+obj01_test_nat-blanco_plano_v1_f0006.jpg,obj01,plano,obj01,0.476,no reconocido,0.476,0.0465,0.4756,0.0003,0.0016
+obj01_test_nat-blanco_plano_v1_f0007.jpg,obj01,plano,obj03,0.6831,no reconocido,0.1947,0.116,0.6831,0.0006,0.0056
+obj01_test_nat-blanco_plano_v1_f0008.jpg,obj01,plano,obj03,0.7352,no reconocido,0.2277,0.0201,0.7352,0.0006,0.0163
+obj01_test_nat-blanco_plano_v1_f0009.jpg,obj01,plano,obj01,0.7475,no reconocido,0.7475,0.0153,0.2153,0.0021,0.0197
+obj01_test_nat-blanco_plano_v1_f0010.jpg,obj01,plano,obj02,0.6729,no reconocido,0.3097,0.6729,0.0159,0.001,0.0006
+obj01_test_nat-blanco_plano_v1_f0011.jpg,obj01,plano,obj02,0.5925,no reconocido,0.2741,0.5925,0.1294,0.0029,0.0011
+obj01_test_nat-blanco_plano_v1_f0012.jpg,obj01,plano,obj01,0.5459,no reconocido,0.5459,0.4292,0.0218,0.0016,0.0016
+obj01_test_nat-blanco_plano_v1_f0013.jpg,obj01,plano,obj02,0.8096,no reconocido,0.159,0.8096,0.0244,0.0054,0.0016
+obj01_test_nat-blanco_plano_v1_f0014.jpg,obj01,plano,obj01,0.4896,no reconocido,0.4896,0.4671,0.0362,0.0054,0.0017
+obj01_test_nat-blanco_plano_v1_f0015.jpg,obj01,plano,obj01,0.7089,no reconocido,0.7089,0.0742,0.2078,0.0012,0.008
+obj01_test_nat-blanco_plano_v1_f0016.jpg,obj01,plano,obj02,0.5007,no reconocido,0.4399,0.5007,0.0548,0.0011,0.0036
+obj01_test_nat-blanco_plano_v1_f0017.jpg,obj01,plano,obj01,0.6239,no reconocido,0.6239,0.1909,0.1755,0.0026,0.0071
+obj01_test_nat-blanco_plano_v1_f0018.jpg,obj01,plano,obj01,0.6965,no reconocido,0.6965,0.0063,0.2898,0.0005,0.0069
+obj01_test_nat-blanco_plano_v1_f0019.jpg,obj01,plano,obj03,0.6592,no reconocido,0.2925,0.0111,0.6592,0.0016,0.0356
+obj01_test_nat-blanco_plano_v1_f0020.jpg,obj01,plano,obj01,0.8807,obj01,0.8807,0.0016,0.1089,0.0001,0.0087
+obj01_test_nat-blanco_plano_v1_f0021.jpg,obj01,plano,obj01,0.929,obj01,0.929,0.0018,0.0676,0.0,0.0016
+obj01_test_nat-blanco_plano_v1_f0022.jpg,obj01,plano,obj01,0.8313,obj01,0.8313,0.0197,0.1475,0.0002,0.0013
+obj01_test_nat-blanco_plano_v1_f0023.jpg,obj01,plano,obj01,0.6114,no reconocido,0.6114,0.0051,0.378,0.0002,0.0054
+obj01_test_nat-blanco_plano_v1_f0024.jpg,obj01,plano,obj03,0.507,no reconocido,0.4409,0.0103,0.507,0.0016,0.0401
+obj01_test_nat-blanco_plano_v1_f0025.jpg,obj01,plano,obj01,0.8043,no reconocido,0.8043,0.0348,0.1463,0.0019,0.0127
+obj01_test_nat-blanco_plano_v1_f0026.jpg,obj01,plano,obj01,0.8567,obj01,0.8567,0.0274,0.1071,0.0009,0.008
+obj01_test_nat-blanco_plano_v1_f0027.jpg,obj01,plano,obj01,0.6647,no reconocido,0.6647,0.1752,0.1513,0.0056,0.0033
+obj01_test_nat-blanco_plano_v1_f0028.jpg,obj01,plano,obj01,0.7343,no reconocido,0.7343,0.15,0.1142,0.0004,0.0011
+obj01_test_nat-blanco_plano_v1_f0029.jpg,obj01,plano,obj02,0.6282,no reconocido,0.331,0.6282,0.0385,0.0011,0.0012
+obj01_test_nat-blanco_plano_v1_f0030.jpg,obj01,plano,obj02,0.5836,no reconocido,0.3613,0.5836,0.0513,0.0014,0.0024
+obj01_test_nat-blanco_vert_v1_f0001.jpg,obj01,vert,obj02,0.3499,no reconocido,0.3032,0.3499,0.3376,0.0035,0.0059
+obj01_test_nat-blanco_vert_v1_f0002.jpg,obj01,vert,obj01,0.4658,no reconocido,0.4658,0.0398,0.4554,0.0007,0.0383
+obj01_test_nat-blanco_vert_v1_f0003.jpg,obj01,vert,obj03,0.4347,no reconocido,0.3857,0.1405,0.4347,0.0041,0.035
+obj01_test_nat-blanco_vert_v1_f0004.jpg,obj01,vert,obj03,0.3635,no reconocido,0.3182,0.2964,0.3635,0.0031,0.0189
+obj01_test_nat-blanco_vert_v1_f0005.jpg,obj01,vert,obj01,0.6486,no reconocido,0.6486,0.1288,0.203,0.0044,0.0151
+obj01_test_nat-blanco_vert_v1_f0006.jpg,obj01,vert,obj01,0.7064,no reconocido,0.7064,0.0487,0.2389,0.0005,0.0056
+obj01_test_nat-blanco_vert_v1_f0007.jpg,obj01,vert,obj03,0.5742,no reconocido,0.2377,0.016,0.5742,0.0031,0.1691
+obj01_test_nat-blanco_vert_v1_f0008.jpg,obj01,vert,obj01,0.6894,no reconocido,0.6894,0.0964,0.1922,0.003,0.0191
+obj01_test_nat-blanco_vert_v1_f0009.jpg,obj01,vert,obj01,0.7137,no reconocido,0.7137,0.0123,0.2494,0.0004,0.0243
+obj01_test_nat-blanco_vert_v1_f0010.jpg,obj01,vert,obj01,0.7872,no reconocido,0.7872,0.0059,0.1743,0.0002,0.0324
+obj01_test_nat-blanco_vert_v1_f0011.jpg,obj01,vert,obj01,0.7912,no reconocido,0.7912,0.0117,0.1803,0.0001,0.0166
+obj01_test_nat-blanco_vert_v1_f0012.jpg,obj01,vert,obj01,0.9075,obj01,0.9075,0.0144,0.0692,0.0002,0.0088
+obj01_test_nat-blanco_vert_v1_f0013.jpg,obj01,vert,obj01,0.6772,no reconocido,0.6772,0.0301,0.2734,0.0002,0.019
+obj01_test_nat-blanco_vert_v1_f0014.jpg,obj01,vert,obj01,0.8347,obj01,0.8347,0.0006,0.1545,0.0,0.0103
+obj01_test_nat-blanco_vert_v1_f0015.jpg,obj01,vert,obj01,0.8852,obj01,0.8852,0.0021,0.0575,0.0003,0.0548
+obj01_test_nat-blanco_vert_v1_f0016.jpg,obj01,vert,obj01,0.8266,obj01,0.8266,0.0042,0.1014,0.0005,0.0672
+obj01_test_nat-blanco_vert_v1_f0017.jpg,obj01,vert,obj03,0.6047,no reconocido,0.3043,0.0427,0.6047,0.0049,0.0434
+obj01_test_nat-blanco_vert_v1_f0018.jpg,obj01,vert,obj01,0.5031,no reconocido,0.5031,0.2065,0.2761,0.0061,0.0083
+obj01_test_nat-blanco_vert_v1_f0019.jpg,obj01,vert,obj02,0.4637,no reconocido,0.2661,0.4637,0.2669,0.0014,0.0018
+obj01_test_nat-blanco_vert_v1_f0020.jpg,obj01,vert,obj02,0.7686,no reconocido,0.1347,0.7686,0.0818,0.0108,0.004
+obj01_test_nat-blanco_vert_v1_f0021.jpg,obj01,vert,obj02,0.6449,no reconocido,0.2061,0.6449,0.1336,0.0098,0.0056
+obj01_test_nat-blanco_vert_v1_f0022.jpg,obj01,vert,obj02,0.6991,no reconocido,0.2201,0.6991,0.0786,0.0009,0.0013
+obj01_test_nat-blanco_vert_v1_f0023.jpg,obj01,vert,obj02,0.5844,no reconocido,0.3506,0.5844,0.0633,0.0009,0.0008
+obj01_test_nat-blanco_vert_v1_f0024.jpg,obj01,vert,obj02,0.7304,no reconocido,0.2122,0.7304,0.0558,0.0009,0.0007
+obj01_test_nat-blanco_vert_v1_f0025.jpg,obj01,vert,obj02,0.4545,no reconocido,0.2128,0.4545,0.3178,0.008,0.0069
+obj01_test_nat-blanco_vert_v1_f0026.jpg,obj01,vert,obj02,0.4655,no reconocido,0.2939,0.4655,0.2269,0.0037,0.01
+obj01_test_nat-blanco_vert_v1_f0027.jpg,obj01,vert,obj02,0.5366,no reconocido,0.2388,0.5366,0.2093,0.0072,0.0081
+obj01_test_nat-blanco_vert_v1_f0028.jpg,obj01,vert,obj02,0.5088,no reconocido,0.26,0.5088,0.2035,0.0158,0.012
+obj01_test_nat-blanco_vert_v1_f0029.jpg,obj01,vert,obj02,0.3701,no reconocido,0.3218,0.3701,0.2992,0.002,0.0069
+obj01_test_nat-blanco_vert_v1_f0030.jpg,obj01,vert,obj02,0.4609,no reconocido,0.3293,0.4609,0.208,0.0003,0.0014
+obj02_test_nat-blanco_plano_v1_f0001.jpg,obj02,plano,obj02,0.4147,no reconocido,0.1837,0.4147,0.3825,0.0045,0.0146
+obj02_test_nat-blanco_plano_v1_f0002.jpg,obj02,plano,obj01,0.5555,no reconocido,0.5555,0.3756,0.0678,0.0004,0.0008
+obj02_test_nat-blanco_plano_v1_f0003.jpg,obj02,plano,obj02,0.6149,no reconocido,0.2488,0.6149,0.1338,0.0009,0.0015
+obj02_test_nat-blanco_plano_v1_f0004.jpg,obj02,plano,obj02,0.6636,no reconocido,0.2177,0.6636,0.1092,0.0047,0.0048
+obj02_test_nat-blanco_plano_v1_f0005.jpg,obj02,plano,obj03,0.3866,no reconocido,0.2311,0.3614,0.3866,0.0062,0.0148
+obj02_test_nat-blanco_plano_v1_f0006.jpg,obj02,plano,obj02,0.6027,no reconocido,0.3715,0.6027,0.0251,0.0002,0.0005
+obj02_test_nat-blanco_plano_v1_f0007.jpg,obj02,plano,obj01,0.5984,no reconocido,0.5984,0.2603,0.1386,0.0008,0.002
+obj02_test_nat-blanco_plano_v1_f0008.jpg,obj02,plano,obj03,0.6611,no reconocido,0.207,0.1263,0.6611,0.0008,0.0047
+obj02_test_nat-blanco_plano_v1_f0009.jpg,obj02,plano,obj03,0.7244,no reconocido,0.1394,0.1301,0.7244,0.0005,0.0056
+obj02_test_nat-blanco_plano_v1_f0010.jpg,obj02,plano,obj02,0.3345,no reconocido,0.3177,0.3345,0.3235,0.0112,0.0131
+obj02_test_nat-blanco_plano_v1_f0011.jpg,obj02,plano,obj03,0.7101,no reconocido,0.2137,0.0458,0.7101,0.0043,0.0261
+obj02_test_nat-blanco_plano_v1_f0012.jpg,obj02,plano,obj02,0.6411,no reconocido,0.2989,0.6411,0.057,0.001,0.002
+obj02_test_nat-blanco_plano_v1_f0013.jpg,obj02,plano,obj02,0.6245,no reconocido,0.3094,0.6245,0.059,0.0043,0.0029
+obj02_test_nat-blanco_plano_v1_f0014.jpg,obj02,plano,obj02,0.5003,no reconocido,0.2564,0.5003,0.2348,0.0036,0.0049
+obj02_test_nat-blanco_plano_v1_f0015.jpg,obj02,plano,obj02,0.684,no reconocido,0.3014,0.684,0.0112,0.0023,0.001
+obj02_test_nat-blanco_plano_v1_f0016.jpg,obj02,plano,obj02,0.5905,no reconocido,0.3732,0.5905,0.0307,0.0035,0.0021
+obj02_test_nat-blanco_plano_v1_f0017.jpg,obj02,plano,obj02,0.5941,no reconocido,0.2294,0.5941,0.1655,0.0049,0.0061
+obj02_test_nat-blanco_plano_v1_f0018.jpg,obj02,plano,obj02,0.7772,no reconocido,0.1309,0.7772,0.0783,0.0061,0.0074
+obj02_test_nat-blanco_plano_v1_f0019.jpg,obj02,plano,obj02,0.7426,no reconocido,0.2006,0.7426,0.053,0.0007,0.0031
+obj02_test_nat-blanco_plano_v1_f0020.jpg,obj02,plano,obj02,0.5752,no reconocido,0.3149,0.5752,0.0967,0.0068,0.0064
+obj02_test_nat-blanco_plano_v1_f0021.jpg,obj02,plano,obj02,0.6728,no reconocido,0.2321,0.6728,0.093,0.0006,0.0015
+obj02_test_nat-blanco_plano_v1_f0022.jpg,obj02,plano,obj01,0.4477,no reconocido,0.4477,0.3905,0.1603,0.0006,0.0009
+obj02_test_nat-blanco_plano_v1_f0023.jpg,obj02,plano,obj02,0.4542,no reconocido,0.4003,0.4542,0.1449,0.0003,0.0004
+obj02_test_nat-blanco_plano_v1_f0024.jpg,obj02,plano,obj02,0.7672,no reconocido,0.1446,0.7672,0.0843,0.0014,0.0023
+obj02_test_nat-blanco_plano_v1_f0025.jpg,obj02,plano,obj02,0.4124,no reconocido,0.222,0.4124,0.3584,0.0018,0.0055
+obj02_test_nat-blanco_plano_v1_f0026.jpg,obj02,plano,obj02,0.8749,obj02,0.0957,0.8749,0.0273,0.0008,0.0014
+obj02_test_nat-blanco_plano_v1_f0027.jpg,obj02,plano,obj03,0.4427,no reconocido,0.223,0.333,0.4427,0.0003,0.001
+obj02_test_nat-blanco_plano_v1_f0028.jpg,obj02,plano,obj03,0.7324,no reconocido,0.1522,0.1133,0.7324,0.0003,0.0019
+obj02_test_nat-blanco_plano_v1_f0029.jpg,obj02,plano,obj02,0.5204,no reconocido,0.1981,0.5204,0.2698,0.0043,0.0074
+obj02_test_nat-blanco_plano_v1_f0030.jpg,obj02,plano,obj01,0.482,no reconocido,0.482,0.2877,0.2212,0.0032,0.0059
+obj02_test_nat-blanco_vert_v1_f0001.jpg,obj02,vert,obj02,0.6248,no reconocido,0.2234,0.6248,0.1372,0.0051,0.0095
+obj02_test_nat-blanco_vert_v1_f0002.jpg,obj02,vert,obj02,0.6381,no reconocido,0.231,0.6381,0.1238,0.0031,0.0041
+obj02_test_nat-blanco_vert_v1_f0003.jpg,obj02,vert,obj02,0.4772,no reconocido,0.235,0.4772,0.2622,0.008,0.0176
+obj02_test_nat-blanco_vert_v1_f0004.jpg,obj02,vert,obj02,0.6279,no reconocido,0.1281,0.6279,0.2005,0.0152,0.0283
+obj02_test_nat-blanco_vert_v1_f0005.jpg,obj02,vert,obj02,0.4643,no reconocido,0.2088,0.4643,0.2988,0.0134,0.0148
+obj02_test_nat-blanco_vert_v1_f0006.jpg,obj02,vert,obj02,0.5664,no reconocido,0.1728,0.5664,0.2533,0.0029,0.0045
+obj02_test_nat-blanco_vert_v1_f0007.jpg,obj02,vert,obj02,0.5815,no reconocido,0.1511,0.5815,0.2526,0.0029,0.012
+obj02_test_nat-blanco_vert_v1_f0008.jpg,obj02,vert,obj02,0.4094,no reconocido,0.3345,0.4094,0.2233,0.0066,0.0262
+obj02_test_nat-blanco_vert_v1_f0009.jpg,obj02,vert,obj03,0.584,no reconocido,0.3468,0.0445,0.584,0.0018,0.0227
+obj02_test_nat-blanco_vert_v1_f0010.jpg,obj02,vert,obj01,0.5037,no reconocido,0.5037,0.2147,0.2657,0.0051,0.0108
+obj02_test_nat-blanco_vert_v1_f0011.jpg,obj02,vert,obj01,0.4402,no reconocido,0.4402,0.2193,0.3326,0.0019,0.0059
+obj02_test_nat-blanco_vert_v1_f0012.jpg,obj02,vert,obj03,0.4259,no reconocido,0.344,0.2068,0.4259,0.0079,0.0155
+obj02_test_nat-blanco_vert_v1_f0013.jpg,obj02,vert,obj01,0.5153,no reconocido,0.5153,0.1409,0.323,0.0037,0.0172
+obj02_test_nat-blanco_vert_v1_f0014.jpg,obj02,vert,obj02,0.3973,no reconocido,0.2154,0.3973,0.3544,0.0092,0.0238
+obj02_test_nat-blanco_vert_v1_f0015.jpg,obj02,vert,obj02,0.4616,no reconocido,0.147,0.4616,0.3541,0.0124,0.0249
+obj02_test_nat-blanco_vert_v1_f0016.jpg,obj02,vert,obj02,0.4879,no reconocido,0.1881,0.4879,0.3043,0.0077,0.012
+obj02_test_nat-blanco_vert_v1_f0017.jpg,obj02,vert,obj03,0.397,no reconocido,0.2102,0.3761,0.397,0.005,0.0116
+obj02_test_nat-blanco_vert_v1_f0018.jpg,obj02,vert,obj02,0.8314,obj02,0.0973,0.8314,0.0673,0.0025,0.0015
+obj02_test_nat-blanco_vert_v1_f0019.jpg,obj02,vert,obj02,0.6994,no reconocido,0.1757,0.6994,0.1179,0.0033,0.0037
+obj02_test_nat-blanco_vert_v1_f0020.jpg,obj02,vert,obj02,0.5491,no reconocido,0.2517,0.5491,0.1839,0.0084,0.007
+obj02_test_nat-blanco_vert_v1_f0021.jpg,obj02,vert,obj02,0.6828,no reconocido,0.1618,0.6828,0.1442,0.0063,0.0048
+obj02_test_nat-blanco_vert_v1_f0022.jpg,obj02,vert,obj02,0.5829,no reconocido,0.2262,0.5829,0.173,0.011,0.0069
+obj02_test_nat-blanco_vert_v1_f0023.jpg,obj02,vert,obj02,0.6779,no reconocido,0.1971,0.6779,0.1148,0.0065,0.0038
+obj02_test_nat-blanco_vert_v1_f0024.jpg,obj02,vert,obj02,0.5495,no reconocido,0.1763,0.5495,0.2537,0.0083,0.0122
+obj02_test_nat-blanco_vert_v1_f0025.jpg,obj02,vert,obj02,0.4508,no reconocido,0.2184,0.4508,0.3098,0.0048,0.0162
+obj02_test_nat-blanco_vert_v1_f0026.jpg,obj02,vert,obj02,0.6201,no reconocido,0.214,0.6201,0.1529,0.0071,0.0059
+obj02_test_nat-blanco_vert_v1_f0027.jpg,obj02,vert,obj02,0.4334,no reconocido,0.201,0.4334,0.3547,0.0039,0.007
+obj02_test_nat-blanco_vert_v1_f0028.jpg,obj02,vert,obj02,0.6314,no reconocido,0.2701,0.6314,0.0952,0.0013,0.002
+obj02_test_nat-blanco_vert_v1_f0029.jpg,obj02,vert,obj02,0.4551,no reconocido,0.216,0.4551,0.318,0.0041,0.0068
+obj02_test_nat-blanco_vert_v1_f0030.jpg,obj02,vert,obj01,0.4375,no reconocido,0.4375,0.1579,0.3954,0.0011,0.0081
+obj03_test_nat-blanco_plano_v1_f0001.jpg,obj03,plano,obj03,0.6867,no reconocido,0.2662,0.0176,0.6867,0.0039,0.0255
+obj03_test_nat-blanco_plano_v1_f0002.jpg,obj03,plano,obj03,0.9526,obj03,0.0319,0.0057,0.9526,0.0002,0.0096
+obj03_test_nat-blanco_plano_v1_f0003.jpg,obj03,plano,obj03,0.9637,obj03,0.0288,0.0022,0.9637,0.0004,0.0049
+obj03_test_nat-blanco_plano_v1_f0004.jpg,obj03,plano,obj03,0.9764,obj03,0.0105,0.0045,0.9764,0.0005,0.008
+obj03_test_nat-blanco_plano_v1_f0005.jpg,obj03,plano,obj03,0.9787,obj03,0.014,0.0023,0.9787,0.0003,0.0046
+obj03_test_nat-blanco_plano_v1_f0006.jpg,obj03,plano,obj03,0.9194,obj03,0.0658,0.012,0.9194,0.0003,0.0025
+obj03_test_nat-blanco_plano_v1_f0007.jpg,obj03,plano,obj03,0.9056,obj03,0.0823,0.0101,0.9056,0.0004,0.0017
+obj03_test_nat-blanco_plano_v1_f0008.jpg,obj03,plano,obj03,0.9758,obj03,0.0165,0.002,0.9758,0.0003,0.0053
+obj03_test_nat-blanco_plano_v1_f0009.jpg,obj03,plano,obj03,0.984,obj03,0.0037,0.0013,0.984,0.0001,0.0109
+obj03_test_nat-blanco_plano_v1_f0010.jpg,obj03,plano,obj03,0.887,obj03,0.0672,0.0068,0.887,0.0013,0.0376
+obj03_test_nat-blanco_plano_v1_f0011.jpg,obj03,plano,obj03,0.9543,obj03,0.0408,0.0023,0.9543,0.0,0.0025
+obj03_test_nat-blanco_plano_v1_f0012.jpg,obj03,plano,obj03,0.9216,obj03,0.0722,0.001,0.9216,0.0001,0.0051
+obj03_test_nat-blanco_plano_v1_f0013.jpg,obj03,plano,obj03,0.9874,obj03,0.0053,0.0028,0.9874,0.0002,0.0043
+obj03_test_nat-blanco_plano_v1_f0014.jpg,obj03,plano,obj03,0.9188,obj03,0.0668,0.007,0.9188,0.0004,0.007
+obj03_test_nat-blanco_plano_v1_f0015.jpg,obj03,plano,obj03,0.6449,no reconocido,0.0334,0.2842,0.6449,0.0028,0.0347
+obj03_test_nat-blanco_plano_v1_f0016.jpg,obj03,plano,obj03,0.7303,no reconocido,0.0486,0.0657,0.7303,0.0185,0.1369
+obj03_test_nat-blanco_plano_v1_f0017.jpg,obj03,plano,obj03,0.8755,obj03,0.1107,0.0031,0.8755,0.0005,0.0102
+obj03_test_nat-blanco_plano_v1_f0018.jpg,obj03,plano,obj03,0.9651,obj03,0.0129,0.0022,0.9651,0.0003,0.0195
+obj03_test_nat-blanco_plano_v1_f0019.jpg,obj03,plano,obj03,0.8446,obj03,0.0363,0.0727,0.8446,0.0037,0.0427
+obj03_test_nat-blanco_plano_v1_f0020.jpg,obj03,plano,obj03,0.8797,obj03,0.0308,0.0015,0.8797,0.0003,0.0877
+obj03_test_nat-blanco_plano_v1_f0021.jpg,obj03,plano,obj03,0.5858,no reconocido,0.2608,0.0073,0.5858,0.003,0.1432
+obj03_test_nat-blanco_plano_v1_f0022.jpg,obj03,plano,obj03,0.9635,obj03,0.0266,0.0029,0.9635,0.0002,0.0069
+obj03_test_nat-blanco_plano_v1_f0023.jpg,obj03,plano,obj03,0.9806,obj03,0.0148,0.0013,0.9806,0.0002,0.0032
+obj03_test_nat-blanco_plano_v1_f0024.jpg,obj03,plano,obj03,0.9658,obj03,0.0159,0.0048,0.9658,0.0008,0.0127
+obj03_test_nat-blanco_plano_v1_f0025.jpg,obj03,plano,obj03,0.8414,obj03,0.086,0.0235,0.8414,0.0033,0.0458
+obj03_test_nat-blanco_plano_v1_f0026.jpg,obj03,plano,obj03,0.9745,obj03,0.0185,0.0005,0.9745,0.0002,0.0064
+obj03_test_nat-blanco_plano_v1_f0027.jpg,obj03,plano,obj03,0.9737,obj03,0.0193,0.0021,0.9737,0.0002,0.0047
+obj03_test_nat-blanco_plano_v1_f0028.jpg,obj03,plano,obj03,0.9443,obj03,0.0416,0.0064,0.9443,0.0005,0.0071
+obj03_test_nat-blanco_plano_v1_f0029.jpg,obj03,plano,obj03,0.9891,obj03,0.0024,0.004,0.9891,0.0,0.0044
+obj03_test_nat-blanco_plano_v1_f0030.jpg,obj03,plano,obj03,0.9481,obj03,0.0126,0.0058,0.9481,0.0014,0.0322
+obj03_test_nat-blanco_vert_v1_f0001.jpg,obj03,vert,obj03,0.4214,no reconocido,0.2118,0.3433,0.4214,0.0067,0.0169
+obj03_test_nat-blanco_vert_v1_f0002.jpg,obj03,vert,obj03,0.6437,no reconocido,0.1723,0.1574,0.6437,0.0056,0.0211
+obj03_test_nat-blanco_vert_v1_f0003.jpg,obj03,vert,obj03,0.837,obj03,0.1403,0.0077,0.837,0.0002,0.0147
+obj03_test_nat-blanco_vert_v1_f0004.jpg,obj03,vert,obj03,0.5706,no reconocido,0.1158,0.2966,0.5706,0.0029,0.0141
+obj03_test_nat-blanco_vert_v1_f0005.jpg,obj03,vert,obj03,0.5522,no reconocido,0.2096,0.2367,0.5522,0.0002,0.0013
+obj03_test_nat-blanco_vert_v1_f0006.jpg,obj03,vert,obj03,0.5294,no reconocido,0.339,0.1297,0.5294,0.0001,0.0018
+obj03_test_nat-blanco_vert_v1_f0007.jpg,obj03,vert,obj03,0.9209,obj03,0.0508,0.0271,0.9209,0.0001,0.0011
+obj03_test_nat-blanco_vert_v1_f0008.jpg,obj03,vert,obj03,0.9778,obj03,0.0142,0.0022,0.9778,0.0001,0.0057
+obj03_test_nat-blanco_vert_v1_f0009.jpg,obj03,vert,obj03,0.673,no reconocido,0.2788,0.037,0.673,0.0004,0.0108
+obj03_test_nat-blanco_vert_v1_f0010.jpg,obj03,vert,obj03,0.8233,obj03,0.1695,0.0049,0.8233,0.0001,0.0022
+obj03_test_nat-blanco_vert_v1_f0011.jpg,obj03,vert,obj03,0.7784,no reconocido,0.1802,0.0342,0.7784,0.0003,0.0069
+obj03_test_nat-blanco_vert_v1_f0012.jpg,obj03,vert,obj03,0.7795,no reconocido,0.1431,0.0706,0.7795,0.0008,0.006
+obj03_test_nat-blanco_vert_v1_f0013.jpg,obj03,vert,obj03,0.6298,no reconocido,0.3555,0.0098,0.6298,0.0003,0.0047
+obj03_test_nat-blanco_vert_v1_f0014.jpg,obj03,vert,obj03,0.9664,obj03,0.0308,0.0019,0.9664,0.0,0.0009
+obj03_test_nat-blanco_vert_v1_f0015.jpg,obj03,vert,obj03,0.7972,no reconocido,0.1503,0.0505,0.7972,0.0003,0.0018
+obj03_test_nat-blanco_vert_v1_f0016.jpg,obj03,vert,obj03,0.6489,no reconocido,0.1918,0.1571,0.6489,0.0002,0.0019
+obj03_test_nat-blanco_vert_v1_f0017.jpg,obj03,vert,obj03,0.7732,no reconocido,0.0457,0.1808,0.7732,0.0001,0.0003
+obj03_test_nat-blanco_vert_v1_f0018.jpg,obj03,vert,obj03,0.8478,obj03,0.092,0.0595,0.8478,0.0,0.0006
+obj03_test_nat-blanco_vert_v1_f0019.jpg,obj03,vert,obj03,0.3565,no reconocido,0.3397,0.2993,0.3565,0.002,0.0026
+obj03_test_nat-blanco_vert_v1_f0020.jpg,obj03,vert,obj03,0.4821,no reconocido,0.1803,0.3203,0.4821,0.0074,0.0099
+obj03_test_nat-blanco_vert_v1_f0021.jpg,obj03,vert,obj02,0.5703,no reconocido,0.186,0.5703,0.2315,0.0078,0.0044
+obj03_test_nat-blanco_vert_v1_f0022.jpg,obj03,vert,obj02,0.4781,no reconocido,0.1718,0.4781,0.3062,0.015,0.0289
+obj03_test_nat-blanco_vert_v1_f0023.jpg,obj03,vert,obj02,0.417,no reconocido,0.161,0.417,0.3893,0.0142,0.0185
+obj03_test_nat-blanco_vert_v1_f0024.jpg,obj03,vert,obj03,0.5617,no reconocido,0.1101,0.3034,0.5617,0.0132,0.0115
+obj03_test_nat-blanco_vert_v1_f0025.jpg,obj03,vert,obj02,0.3683,no reconocido,0.2617,0.3683,0.3602,0.0032,0.0067
+obj03_test_nat-blanco_vert_v1_f0026.jpg,obj03,vert,obj03,0.7539,no reconocido,0.1652,0.0785,0.7539,0.0004,0.002
+obj03_test_nat-blanco_vert_v1_f0027.jpg,obj03,vert,obj03,0.4258,no reconocido,0.1918,0.3812,0.4258,0.0001,0.001
+obj03_test_nat-blanco_vert_v1_f0028.jpg,obj03,vert,obj03,0.6733,no reconocido,0.2142,0.106,0.6733,0.0017,0.0049
+obj03_test_nat-blanco_vert_v1_f0029.jpg,obj03,vert,obj03,0.9642,obj03,0.0327,0.0026,0.9642,0.0,0.0004
+obj03_test_nat-blanco_vert_v1_f0030.jpg,obj03,vert,obj01,0.5952,no reconocido,0.5952,0.044,0.3574,0.0003,0.0031
+obj03_test_nat-blanco_vert_v1_f0031.jpg,obj03,vert,obj03,0.6347,no reconocido,0.3622,0.0021,0.6347,0.0,0.0009
+obj04_test_nat-blanco_plano_v1_f0001.jpg,obj04,plano,obj04,0.9925,obj04,0.0,0.0002,0.0001,0.9925,0.0071
+obj04_test_nat-blanco_plano_v1_f0002.jpg,obj04,plano,obj04,0.9945,obj04,0.0001,0.0002,0.0001,0.9945,0.0051
+obj04_test_nat-blanco_plano_v1_f0003.jpg,obj04,plano,obj04,0.9332,obj04,0.0101,0.0505,0.0016,0.9332,0.0046
+obj04_test_nat-blanco_plano_v1_f0004.jpg,obj04,plano,obj04,0.9837,obj04,0.0008,0.0091,0.0013,0.9837,0.0051
+obj04_test_nat-blanco_plano_v1_f0005.jpg,obj04,plano,obj04,0.9967,obj04,0.0001,0.0005,0.0001,0.9967,0.0026
+obj04_test_nat-blanco_plano_v1_f0006.jpg,obj04,plano,obj04,0.9941,obj04,0.0006,0.0018,0.0007,0.9941,0.0027
+obj04_test_nat-blanco_plano_v1_f0007.jpg,obj04,plano,obj04,0.9981,obj04,0.0,0.0001,0.0001,0.9981,0.0018
+obj04_test_nat-blanco_plano_v1_f0008.jpg,obj04,plano,obj04,0.9726,obj04,0.0005,0.0031,0.0016,0.9726,0.0221
+obj04_test_nat-blanco_plano_v1_f0009.jpg,obj04,plano,obj04,0.9767,obj04,0.0002,0.0008,0.0011,0.9767,0.0212
+obj04_test_nat-blanco_plano_v1_f0010.jpg,obj04,plano,obj04,0.9905,obj04,0.0001,0.0013,0.001,0.9905,0.007
+obj04_test_nat-blanco_plano_v1_f0011.jpg,obj04,plano,obj04,0.9783,obj04,0.0003,0.0007,0.0005,0.9783,0.0202
+obj04_test_nat-blanco_plano_v1_f0012.jpg,obj04,plano,obj04,0.9959,obj04,0.0002,0.0003,0.0001,0.9959,0.0035
+obj04_test_nat-blanco_plano_v1_f0013.jpg,obj04,plano,obj04,0.9612,obj04,0.0002,0.0007,0.001,0.9612,0.0369
+obj04_test_nat-blanco_plano_v1_f0014.jpg,obj04,plano,obj04,0.9836,obj04,0.0009,0.0049,0.0025,0.9836,0.0081
+obj04_test_nat-blanco_plano_v1_f0015.jpg,obj04,plano,obj04,0.968,obj04,0.0013,0.0027,0.0035,0.968,0.0245
+obj04_test_nat-blanco_plano_v1_f0016.jpg,obj04,plano,obj04,0.9978,obj04,0.0,0.0001,0.0001,0.9978,0.002
+obj04_test_nat-blanco_plano_v1_f0017.jpg,obj04,plano,obj04,0.9436,obj04,0.0,0.0002,0.0002,0.9436,0.056
+obj04_test_nat-blanco_plano_v1_f0018.jpg,obj04,plano,obj04,0.7884,no reconocido,0.0004,0.0004,0.0012,0.7884,0.2095
+obj04_test_nat-blanco_plano_v1_f0019.jpg,obj04,plano,obj04,0.6569,no reconocido,0.0008,0.0026,0.0096,0.6569,0.33
+obj04_test_nat-blanco_plano_v1_f0020.jpg,obj04,plano,obj06,0.5954,no reconocido,0.0009,0.0007,0.0067,0.3963,0.5954
+obj04_test_nat-blanco_plano_v1_f0021.jpg,obj04,plano,obj04,0.9841,obj04,0.0001,0.0,0.0001,0.9841,0.0157
+obj04_test_nat-blanco_plano_v1_f0022.jpg,obj04,plano,obj04,0.995,obj04,0.0001,0.001,0.0005,0.995,0.0035
+obj04_test_nat-blanco_plano_v1_f0023.jpg,obj04,plano,obj04,0.8167,no reconocido,0.0254,0.0851,0.0252,0.8167,0.0476
+obj04_test_nat-blanco_plano_v1_f0024.jpg,obj04,plano,obj02,0.4203,no reconocido,0.0589,0.4203,0.0848,0.389,0.0471
+obj04_test_nat-blanco_plano_v1_f0025.jpg,obj04,plano,obj04,0.5753,no reconocido,0.0738,0.3086,0.0162,0.5753,0.026
+obj04_test_nat-blanco_plano_v1_f0026.jpg,obj04,plano,obj04,0.9202,obj04,0.0097,0.0482,0.0059,0.9202,0.0159
+obj04_test_nat-blanco_plano_v1_f0027.jpg,obj04,plano,obj04,0.9982,obj04,0.0001,0.0001,0.0001,0.9982,0.0015
+obj04_test_nat-blanco_plano_v1_f0028.jpg,obj04,plano,obj04,0.9579,obj04,0.001,0.0097,0.0023,0.9579,0.0291
+obj04_test_nat-blanco_plano_v1_f0029.jpg,obj04,plano,obj04,0.9833,obj04,0.0005,0.0018,0.0015,0.9833,0.0128
+obj04_test_nat-blanco_plano_v1_f0030.jpg,obj04,plano,obj04,0.9965,obj04,0.0001,0.0007,0.0004,0.9965,0.0023
+obj04_test_nat-blanco_vert_v1_f0001.jpg,obj04,vert,obj04,0.6739,no reconocido,0.0262,0.2213,0.0151,0.6739,0.0635
+obj04_test_nat-blanco_vert_v1_f0002.jpg,obj04,vert,obj04,0.508,no reconocido,0.0093,0.4699,0.0033,0.508,0.0094
+obj04_test_nat-blanco_vert_v1_f0003.jpg,obj04,vert,obj04,0.9765,obj04,0.0025,0.0189,0.0007,0.9765,0.0014
+obj04_test_nat-blanco_vert_v1_f0004.jpg,obj04,vert,obj04,0.937,obj04,0.0067,0.0518,0.0017,0.937,0.0028
+obj04_test_nat-blanco_vert_v1_f0005.jpg,obj04,vert,obj04,0.9854,obj04,0.0029,0.0051,0.0006,0.9854,0.006
+obj04_test_nat-blanco_vert_v1_f0006.jpg,obj04,vert,obj04,0.996,obj04,0.0007,0.0012,0.0004,0.996,0.0018
+obj04_test_nat-blanco_vert_v1_f0007.jpg,obj04,vert,obj04,0.7774,no reconocido,0.0044,0.0111,0.0119,0.7774,0.1952
+obj04_test_nat-blanco_vert_v1_f0008.jpg,obj04,vert,obj06,0.7575,no reconocido,0.0102,0.0281,0.0464,0.1578,0.7575
+obj04_test_nat-blanco_vert_v1_f0009.jpg,obj04,vert,obj06,0.3314,no reconocido,0.2237,0.0758,0.2323,0.1368,0.3314
+obj04_test_nat-blanco_vert_v1_f0010.jpg,obj04,vert,obj04,0.9728,obj04,0.0029,0.0189,0.0027,0.9728,0.0026
+obj04_test_nat-blanco_vert_v1_f0011.jpg,obj04,vert,obj04,0.8251,obj04,0.0803,0.0522,0.0142,0.8251,0.0283
+obj04_test_nat-blanco_vert_v1_f0012.jpg,obj04,vert,obj04,0.7275,no reconocido,0.0368,0.2234,0.0068,0.7275,0.0055
+obj04_test_nat-blanco_vert_v1_f0013.jpg,obj04,vert,obj04,0.6184,no reconocido,0.0425,0.2596,0.0306,0.6184,0.0489
+obj04_test_nat-blanco_vert_v1_f0014.jpg,obj04,vert,obj04,0.7527,no reconocido,0.0154,0.2012,0.0215,0.7527,0.0093
+obj04_test_nat-blanco_vert_v1_f0015.jpg,obj04,vert,obj04,0.9828,obj04,0.0,0.0005,0.0001,0.9828,0.0166
+obj04_test_nat-blanco_vert_v1_f0016.jpg,obj04,vert,obj04,0.9344,obj04,0.0008,0.0068,0.0008,0.9344,0.0573
+obj04_test_nat-blanco_vert_v1_f0017.jpg,obj04,vert,obj06,0.4156,no reconocido,0.0097,0.1784,0.059,0.3373,0.4156
+obj04_test_nat-blanco_vert_v1_f0018.jpg,obj04,vert,obj02,0.602,no reconocido,0.1999,0.602,0.18,0.0154,0.0027
+obj04_test_nat-blanco_vert_v1_f0019.jpg,obj04,vert,obj02,0.6661,no reconocido,0.1978,0.6661,0.1199,0.0131,0.003
+obj04_test_nat-blanco_vert_v1_f0020.jpg,obj04,vert,obj04,0.9427,obj04,0.0027,0.0185,0.0027,0.9427,0.0334
+obj04_test_nat-blanco_vert_v1_f0021.jpg,obj04,vert,obj04,0.9713,obj04,0.0001,0.001,0.0002,0.9713,0.0274
+obj04_test_nat-blanco_vert_v1_f0022.jpg,obj04,vert,obj04,0.5396,no reconocido,0.0171,0.4025,0.0111,0.5396,0.0297
+obj04_test_nat-blanco_vert_v1_f0023.jpg,obj04,vert,obj02,0.5982,no reconocido,0.0098,0.5982,0.0083,0.3724,0.0114
+obj04_test_nat-blanco_vert_v1_f0024.jpg,obj04,vert,obj04,0.9112,obj04,0.0032,0.0831,0.0006,0.9112,0.0019
+obj04_test_nat-blanco_vert_v1_f0025.jpg,obj04,vert,obj04,0.9683,obj04,0.0024,0.0252,0.0008,0.9683,0.0033
+obj04_test_nat-blanco_vert_v1_f0026.jpg,obj04,vert,obj04,0.966,obj04,0.0025,0.0285,0.0006,0.966,0.0023
+obj04_test_nat-blanco_vert_v1_f0027.jpg,obj04,vert,obj04,0.9988,obj04,0.0,0.0002,0.0001,0.9988,0.0009
+obj04_test_nat-blanco_vert_v1_f0028.jpg,obj04,vert,obj04,0.9718,obj04,0.0007,0.0071,0.0026,0.9718,0.0179
+obj04_test_nat-blanco_vert_v1_f0029.jpg,obj04,vert,obj04,0.6079,no reconocido,0.0016,0.0086,0.0074,0.6079,0.3744
+obj04_test_nat-blanco_vert_v1_f0030.jpg,obj04,vert,obj04,0.9986,obj04,0.0,0.0001,0.0,0.9986,0.0013
+obj05_test_nat-blanco_plano_v1_f0001.jpg,obj05,plano,obj04,0.9529,obj04,0.002,0.0062,0.0151,0.9529,0.0238
+obj05_test_nat-blanco_plano_v1_f0002.jpg,obj05,plano,obj04,0.9902,obj04,0.0001,0.0003,0.0007,0.9902,0.0088
+obj05_test_nat-blanco_plano_v1_f0003.jpg,obj05,plano,obj04,0.956,obj04,0.001,0.0039,0.0122,0.956,0.0269
+obj05_test_nat-blanco_plano_v1_f0004.jpg,obj05,plano,obj04,0.979,obj04,0.0017,0.0084,0.0061,0.979,0.0048
+obj05_test_nat-blanco_plano_v1_f0005.jpg,obj05,plano,obj04,0.985,obj04,0.0015,0.0047,0.0032,0.985,0.0055
+obj05_test_nat-blanco_plano_v1_f0006.jpg,obj05,plano,obj04,0.8125,no reconocido,0.013,0.0958,0.0631,0.8125,0.0156
+obj05_test_nat-blanco_plano_v1_f0007.jpg,obj05,plano,obj04,0.9382,obj04,0.0087,0.0165,0.0172,0.9382,0.0193
+obj05_test_nat-blanco_plano_v1_f0008.jpg,obj05,plano,obj04,0.9063,obj04,0.0087,0.0172,0.0344,0.9063,0.0334
+obj05_test_nat-blanco_plano_v1_f0009.jpg,obj05,plano,obj04,0.9061,obj04,0.0162,0.0213,0.0363,0.9061,0.0201
+obj05_test_nat-blanco_plano_v1_f0010.jpg,obj05,plano,obj04,0.9862,obj04,0.0046,0.0031,0.0023,0.9862,0.0037
+obj05_test_nat-blanco_plano_v1_f0011.jpg,obj05,plano,obj04,0.99,obj04,0.0012,0.0025,0.002,0.99,0.0043
+obj05_test_nat-blanco_plano_v1_f0012.jpg,obj05,plano,obj04,0.9866,obj04,0.0019,0.0041,0.0025,0.9866,0.0049
+obj05_test_nat-blanco_plano_v1_f0013.jpg,obj05,plano,obj04,0.9971,obj04,0.0001,0.0005,0.0004,0.9971,0.0019
+obj05_test_nat-blanco_plano_v1_f0014.jpg,obj05,plano,obj04,0.9944,obj04,0.0008,0.0016,0.0012,0.9944,0.002
+obj05_test_nat-blanco_plano_v1_f0015.jpg,obj05,plano,obj04,0.9917,obj04,0.0005,0.0033,0.0019,0.9917,0.0026
+obj05_test_nat-blanco_plano_v1_f0016.jpg,obj05,plano,obj04,0.9935,obj04,0.0015,0.0027,0.0007,0.9935,0.0017
+obj05_test_nat-blanco_plano_v1_f0017.jpg,obj05,plano,obj04,0.9976,obj04,0.0003,0.0006,0.0003,0.9976,0.0012
+obj05_test_nat-blanco_plano_v1_f0018.jpg,obj05,plano,obj04,0.9891,obj04,0.0035,0.004,0.001,0.9891,0.0023
+obj05_test_nat-blanco_plano_v1_f0019.jpg,obj05,plano,obj04,0.9841,obj04,0.0032,0.0077,0.0022,0.9841,0.0028
+obj05_test_nat-blanco_plano_v1_f0020.jpg,obj05,plano,obj04,0.9966,obj04,0.0005,0.0009,0.0004,0.9966,0.0016
+obj05_test_nat-blanco_plano_v1_f0021.jpg,obj05,plano,obj04,0.9927,obj04,0.0006,0.0031,0.0018,0.9927,0.0019
+obj05_test_nat-blanco_plano_v1_f0022.jpg,obj05,plano,obj04,0.9282,obj04,0.0044,0.0104,0.034,0.9282,0.023
+obj05_test_nat-blanco_plano_v1_f0023.jpg,obj05,plano,obj04,0.9726,obj04,0.0001,0.0007,0.0023,0.9726,0.0243
+obj05_test_nat-blanco_plano_v1_f0024.jpg,obj05,plano,obj04,0.8513,obj04,0.0189,0.0215,0.0716,0.8513,0.0366
+obj05_test_nat-blanco_plano_v1_f0025.jpg,obj05,plano,obj04,0.9237,obj04,0.0037,0.028,0.0346,0.9237,0.01
+obj05_test_nat-blanco_plano_v1_f0026.jpg,obj05,plano,obj04,0.6725,no reconocido,0.0215,0.1163,0.1166,0.6725,0.073
+obj05_test_nat-blanco_plano_v1_f0027.jpg,obj05,plano,obj04,0.9204,obj04,0.0031,0.0175,0.032,0.9204,0.0271
+obj05_test_nat-blanco_plano_v1_f0028.jpg,obj05,plano,obj04,0.917,obj04,0.0151,0.0174,0.0293,0.917,0.0212
+obj05_test_nat-blanco_plano_v1_f0029.jpg,obj05,plano,obj04,0.9297,obj04,0.0044,0.011,0.016,0.9297,0.0388
+obj05_test_nat-blanco_plano_v1_f0030.jpg,obj05,plano,obj04,0.9962,obj04,0.0008,0.0007,0.0004,0.9962,0.002
+obj05_test_nat-blanco_plano_v1_f0031.jpg,obj05,plano,obj04,0.9962,obj04,0.0006,0.001,0.0007,0.9962,0.0015
+obj05_test_nat-blanco_vert_v1_f0001.jpg,obj05,vert,obj04,0.6504,no reconocido,0.0801,0.2512,0.0094,0.6504,0.0088
+obj05_test_nat-blanco_vert_v1_f0002.jpg,obj05,vert,obj04,0.7906,no reconocido,0.0466,0.1415,0.007,0.7906,0.0143
+obj05_test_nat-blanco_vert_v1_f0003.jpg,obj05,vert,obj04,0.8272,obj04,0.0216,0.1107,0.0042,0.8272,0.0363
+obj05_test_nat-blanco_vert_v1_f0004.jpg,obj05,vert,obj04,0.6934,no reconocido,0.0368,0.241,0.009,0.6934,0.0198
+obj05_test_nat-blanco_vert_v1_f0005.jpg,obj05,vert,obj04,0.8253,obj04,0.0065,0.1536,0.0043,0.8253,0.0104
+obj05_test_nat-blanco_vert_v1_f0006.jpg,obj05,vert,obj04,0.9298,obj04,0.0029,0.0378,0.0028,0.9298,0.0267
+obj05_test_nat-blanco_vert_v1_f0007.jpg,obj05,vert,obj04,0.6809,no reconocido,0.0148,0.2802,0.0103,0.6809,0.0138
+obj05_test_nat-blanco_vert_v1_f0008.jpg,obj05,vert,obj04,0.8892,obj04,0.0017,0.0788,0.0054,0.8892,0.0249
+obj05_test_nat-blanco_vert_v1_f0009.jpg,obj05,vert,obj04,0.984,obj04,0.0004,0.0036,0.0007,0.984,0.0113
+obj05_test_nat-blanco_vert_v1_f0010.jpg,obj05,vert,obj04,0.9932,obj04,0.0004,0.0014,0.0004,0.9932,0.0046
+obj05_test_nat-blanco_vert_v1_f0011.jpg,obj05,vert,obj04,0.9489,obj04,0.0019,0.0319,0.0025,0.9489,0.0148
+obj05_test_nat-blanco_vert_v1_f0012.jpg,obj05,vert,obj04,0.9424,obj04,0.001,0.007,0.003,0.9424,0.0465
+obj05_test_nat-blanco_vert_v1_f0013.jpg,obj05,vert,obj04,0.4696,no reconocido,0.0069,0.0458,0.0478,0.4696,0.4297
+obj05_test_nat-blanco_vert_v1_f0014.jpg,obj05,vert,obj04,0.9483,obj04,0.0011,0.0269,0.0047,0.9483,0.019
+obj05_test_nat-blanco_vert_v1_f0015.jpg,obj05,vert,obj04,0.9952,obj04,0.0002,0.0021,0.0002,0.9952,0.0023
+obj05_test_nat-blanco_vert_v1_f0016.jpg,obj05,vert,obj04,0.9338,obj04,0.0107,0.0336,0.0073,0.9338,0.0145
+obj05_test_nat-blanco_vert_v1_f0017.jpg,obj05,vert,obj04,0.9597,obj04,0.0004,0.0295,0.0015,0.9597,0.0089
+obj05_test_nat-blanco_vert_v1_f0018.jpg,obj05,vert,obj04,0.9447,obj04,0.0014,0.0359,0.0015,0.9447,0.0165
+obj05_test_nat-blanco_vert_v1_f0019.jpg,obj05,vert,obj04,0.9303,obj04,0.0033,0.0537,0.004,0.9303,0.0087
+obj05_test_nat-blanco_vert_v1_f0020.jpg,obj05,vert,obj04,0.9993,obj04,0.0,0.0004,0.0,0.9993,0.0003
+obj05_test_nat-blanco_vert_v1_f0021.jpg,obj05,vert,obj04,0.6165,no reconocido,0.0732,0.2852,0.012,0.6165,0.0131
+obj05_test_nat-blanco_vert_v1_f0022.jpg,obj05,vert,obj04,0.6823,no reconocido,0.0499,0.2141,0.0425,0.6823,0.0112
+obj05_test_nat-blanco_vert_v1_f0023.jpg,obj05,vert,obj04,0.9026,obj04,0.022,0.0453,0.0145,0.9026,0.0157
+obj05_test_nat-blanco_vert_v1_f0024.jpg,obj05,vert,obj04,0.7571,no reconocido,0.0275,0.1771,0.0095,0.7571,0.0287
+obj05_test_nat-blanco_vert_v1_f0025.jpg,obj05,vert,obj02,0.5387,no reconocido,0.0485,0.5387,0.0444,0.3271,0.0414
+obj05_test_nat-blanco_vert_v1_f0026.jpg,obj05,vert,obj04,0.9088,obj04,0.0052,0.0538,0.008,0.9088,0.0241
+obj05_test_nat-blanco_vert_v1_f0027.jpg,obj05,vert,obj04,0.9694,obj04,0.0008,0.0244,0.0021,0.9694,0.0033
+obj05_test_nat-blanco_vert_v1_f0028.jpg,obj05,vert,obj04,0.9978,obj04,0.0001,0.0002,0.0,0.9978,0.0019
+obj05_test_nat-blanco_vert_v1_f0029.jpg,obj05,vert,obj04,0.9844,obj04,0.0014,0.0019,0.0011,0.9844,0.0113
+obj05_test_nat-blanco_vert_v1_f0030.jpg,obj05,vert,obj04,0.941,obj04,0.0011,0.0072,0.0063,0.941,0.0445
+obj06_test_nat-blanco_plano_v1_f0001.jpg,obj06,plano,obj06,0.9843,obj06,0.0047,0.0,0.01,0.001,0.9843
+obj06_test_nat-blanco_plano_v1_f0002.jpg,obj06,plano,obj06,0.9072,obj06,0.0024,0.0,0.0893,0.001,0.9072
+obj06_test_nat-blanco_plano_v1_f0003.jpg,obj06,plano,obj06,0.9894,obj06,0.0007,0.0,0.0096,0.0002,0.9894
+obj06_test_nat-blanco_plano_v1_f0004.jpg,obj06,plano,obj06,0.7624,no reconocido,0.0273,0.0,0.2102,0.0,0.7624
+obj06_test_nat-blanco_plano_v1_f0005.jpg,obj06,plano,obj06,0.9415,obj06,0.0207,0.0003,0.0367,0.0008,0.9415
+obj06_test_nat-blanco_plano_v1_f0006.jpg,obj06,plano,obj06,0.8613,obj06,0.0198,0.0015,0.1156,0.0017,0.8613
+obj06_test_nat-blanco_plano_v1_f0007.jpg,obj06,plano,obj06,0.9719,obj06,0.0017,0.0,0.0263,0.0001,0.9719
+obj06_test_nat-blanco_plano_v1_f0008.jpg,obj06,plano,obj06,0.7817,no reconocido,0.014,0.0004,0.2013,0.0026,0.7817
+obj06_test_nat-blanco_plano_v1_f0009.jpg,obj06,plano,obj06,0.9699,obj06,0.0012,0.0,0.0283,0.0005,0.9699
+obj06_test_nat-blanco_plano_v1_f0010.jpg,obj06,plano,obj06,0.9382,obj06,0.0044,0.0004,0.0507,0.0063,0.9382
+obj06_test_nat-blanco_plano_v1_f0011.jpg,obj06,plano,obj06,0.9818,obj06,0.0002,0.0,0.0178,0.0002,0.9818
+obj06_test_nat-blanco_plano_v1_f0012.jpg,obj06,plano,obj06,0.7316,no reconocido,0.0046,0.0005,0.262,0.0013,0.7316
+obj06_test_nat-blanco_plano_v1_f0013.jpg,obj06,plano,obj06,0.9015,obj06,0.0008,0.0005,0.0809,0.0163,0.9015
+obj06_test_nat-blanco_plano_v1_f0014.jpg,obj06,plano,obj03,0.7902,no reconocido,0.0062,0.0032,0.7902,0.0058,0.1947
+obj06_test_nat-blanco_plano_v1_f0015.jpg,obj06,plano,obj06,0.939,obj06,0.0003,0.0001,0.0575,0.003,0.939
+obj06_test_nat-blanco_plano_v1_f0016.jpg,obj06,plano,obj06,0.9238,obj06,0.0002,0.0001,0.0758,0.0002,0.9238
+obj06_test_nat-blanco_plano_v1_f0017.jpg,obj06,plano,obj06,0.9933,obj06,0.0001,0.0001,0.0052,0.0013,0.9933
+obj06_test_nat-blanco_plano_v1_f0018.jpg,obj06,plano,obj06,0.9851,obj06,0.0001,0.0001,0.0071,0.0075,0.9851
+obj06_test_nat-blanco_plano_v1_f0019.jpg,obj06,plano,obj06,0.964,obj06,0.0024,0.001,0.0188,0.0139,0.964
+obj06_test_nat-blanco_plano_v1_f0020.jpg,obj06,plano,obj06,0.9248,obj06,0.005,0.0032,0.0149,0.0521,0.9248
+obj06_test_nat-blanco_plano_v1_f0021.jpg,obj06,plano,obj06,0.9699,obj06,0.009,0.0003,0.0142,0.0066,0.9699
+obj06_test_nat-blanco_plano_v1_f0022.jpg,obj06,plano,obj06,0.9427,obj06,0.0033,0.0,0.0536,0.0003,0.9427
+obj06_test_nat-blanco_plano_v1_f0023.jpg,obj06,plano,obj06,0.9652,obj06,0.0011,0.0002,0.0273,0.0063,0.9652
+obj06_test_nat-blanco_plano_v1_f0024.jpg,obj06,plano,obj06,0.762,no reconocido,0.0105,0.0,0.2275,0.0,0.762
+obj06_test_nat-blanco_plano_v1_f0025.jpg,obj06,plano,obj06,0.8219,obj06,0.0106,0.0005,0.1663,0.0007,0.8219
+obj06_test_nat-blanco_plano_v1_f0026.jpg,obj06,plano,obj06,0.9181,obj06,0.0026,0.0001,0.0788,0.0004,0.9181
+obj06_test_nat-blanco_plano_v1_f0027.jpg,obj06,plano,obj06,0.6288,no reconocido,0.0089,0.0023,0.3578,0.0022,0.6288
+obj06_test_nat-blanco_plano_v1_f0028.jpg,obj06,plano,obj06,0.9091,obj06,0.0061,0.0003,0.0832,0.0013,0.9091
+obj06_test_nat-blanco_plano_v1_f0029.jpg,obj06,plano,obj06,0.9771,obj06,0.0006,0.0002,0.0085,0.0135,0.9771
+obj06_test_nat-blanco_plano_v1_f0030.jpg,obj06,plano,obj06,0.7469,no reconocido,0.0064,0.0039,0.2207,0.0221,0.7469
+obj06_test_nat-blanco_plano_v1_f0031.jpg,obj06,plano,obj06,0.7346,no reconocido,0.0053,0.0012,0.2424,0.0165,0.7346
+obj06_test_nat-blanco_vert_v1_f0001.jpg,obj06,vert,obj06,0.9373,obj06,0.0319,0.0006,0.0224,0.0079,0.9373
+obj06_test_nat-blanco_vert_v1_f0002.jpg,obj06,vert,obj06,0.858,obj06,0.0475,0.0082,0.0756,0.0107,0.858
+obj06_test_nat-blanco_vert_v1_f0003.jpg,obj06,vert,obj06,0.9515,obj06,0.0209,0.0026,0.0198,0.0052,0.9515
+obj06_test_nat-blanco_vert_v1_f0004.jpg,obj06,vert,obj06,0.9952,obj06,0.001,0.0001,0.0035,0.0002,0.9952
+obj06_test_nat-blanco_vert_v1_f0005.jpg,obj06,vert,obj06,0.9941,obj06,0.0003,0.0,0.0056,0.0,0.9941
+obj06_test_nat-blanco_vert_v1_f0006.jpg,obj06,vert,obj06,0.9664,obj06,0.0165,0.0,0.0171,0.0,0.9664
+obj06_test_nat-blanco_vert_v1_f0007.jpg,obj06,vert,obj06,0.7341,no reconocido,0.0674,0.0001,0.1984,0.0,0.7341
+obj06_test_nat-blanco_vert_v1_f0008.jpg,obj06,vert,obj03,0.5743,no reconocido,0.3176,0.0014,0.5743,0.0001,0.1066
+obj06_test_nat-blanco_vert_v1_f0009.jpg,obj06,vert,obj03,0.5952,no reconocido,0.0222,0.0095,0.5952,0.0023,0.3708
+obj06_test_nat-blanco_vert_v1_f0010.jpg,obj06,vert,obj06,0.72,no reconocido,0.0416,0.0253,0.1767,0.0365,0.72
+obj06_test_nat-blanco_vert_v1_f0011.jpg,obj06,vert,obj03,0.9492,obj03,0.0223,0.0004,0.9492,0.0001,0.028
+obj06_test_nat-blanco_vert_v1_f0012.jpg,obj06,vert,obj06,0.9393,obj06,0.0153,0.0,0.0453,0.0001,0.9393
+obj06_test_nat-blanco_vert_v1_f0013.jpg,obj06,vert,obj06,0.9852,obj06,0.006,0.0001,0.0081,0.0006,0.9852
+obj06_test_nat-blanco_vert_v1_f0014.jpg,obj06,vert,obj06,0.5591,no reconocido,0.1447,0.0739,0.1604,0.0619,0.5591
+obj06_test_nat-blanco_vert_v1_f0015.jpg,obj06,vert,obj06,0.8424,obj06,0.0599,0.0016,0.0947,0.0014,0.8424
+obj06_test_nat-blanco_vert_v1_f0016.jpg,obj06,vert,obj06,0.9824,obj06,0.0097,0.0002,0.0069,0.0008,0.9824
+obj06_test_nat-blanco_vert_v1_f0017.jpg,obj06,vert,obj06,0.9607,obj06,0.0163,0.0007,0.0185,0.0038,0.9607
+obj06_test_nat-blanco_vert_v1_f0018.jpg,obj06,vert,obj06,0.9412,obj06,0.0269,0.0012,0.0284,0.0023,0.9412
+obj06_test_nat-blanco_vert_v1_f0019.jpg,obj06,vert,obj01,0.3778,no reconocido,0.3778,0.0035,0.3314,0.0003,0.2871
+obj06_test_nat-blanco_vert_v1_f0020.jpg,obj06,vert,obj03,0.7819,no reconocido,0.1246,0.0229,0.7819,0.0005,0.0701
+obj06_test_nat-blanco_vert_v1_f0021.jpg,obj06,vert,obj03,0.5626,no reconocido,0.3841,0.031,0.5626,0.0013,0.0211
+obj06_test_nat-blanco_vert_v1_f0022.jpg,obj06,vert,obj06,0.8322,obj06,0.0479,0.0001,0.1193,0.0005,0.8322
+obj06_test_nat-blanco_vert_v1_f0023.jpg,obj06,vert,obj06,0.937,obj06,0.0266,0.0018,0.0301,0.0044,0.937
+obj06_test_nat-blanco_vert_v1_f0024.jpg,obj06,vert,obj06,0.9628,obj06,0.0242,0.0004,0.0116,0.001,0.9628
+obj06_test_nat-blanco_vert_v1_f0025.jpg,obj06,vert,obj06,0.4276,no reconocido,0.1558,0.1071,0.2653,0.0443,0.4276
+obj06_test_nat-blanco_vert_v1_f0026.jpg,obj06,vert,obj06,0.9186,obj06,0.0323,0.0041,0.0438,0.0011,0.9186
+obj06_test_nat-blanco_vert_v1_f0027.jpg,obj06,vert,obj06,0.5209,no reconocido,0.1988,0.0014,0.2785,0.0004,0.5209
+obj06_test_nat-blanco_vert_v1_f0028.jpg,obj06,vert,obj06,0.9828,obj06,0.0041,0.0,0.0131,0.0,0.9828
+obj06_test_nat-blanco_vert_v1_f0029.jpg,obj06,vert,obj06,0.9369,obj06,0.0033,0.0002,0.0592,0.0004,0.9369
+obj06_test_nat-blanco_vert_v1_f0030.jpg,obj06,vert,obj03,0.8827,obj03,0.0477,0.0036,0.8827,0.0001,0.0659
+obj07_test_nat-blanco_plano_v1_f0001.jpg,obj07,plano,obj04,0.5641,no reconocido,0.1879,0.1555,0.0398,0.5641,0.0527
+obj07_test_nat-blanco_plano_v1_f0002.jpg,obj07,plano,obj04,0.7476,no reconocido,0.1533,0.0195,0.0436,0.7476,0.036
+obj07_test_nat-blanco_plano_v1_f0003.jpg,obj07,plano,obj04,0.6317,no reconocido,0.2195,0.0357,0.0417,0.6317,0.0714
+obj07_test_nat-blanco_plano_v1_f0004.jpg,obj07,plano,obj04,0.9753,obj04,0.0014,0.0023,0.002,0.9753,0.0191
+obj07_test_nat-blanco_plano_v1_f0005.jpg,obj07,plano,obj04,0.9547,obj04,0.0111,0.0079,0.0065,0.9547,0.0197
+obj07_test_nat-blanco_plano_v1_f0006.jpg,obj07,plano,obj04,0.7461,no reconocido,0.1255,0.0085,0.0347,0.7461,0.0852
+obj07_test_nat-blanco_plano_v1_f0007.jpg,obj07,plano,obj01,0.7001,no reconocido,0.7001,0.1239,0.0727,0.0788,0.0244
+obj07_test_nat-blanco_plano_v1_f0008.jpg,obj07,plano,obj01,0.5028,no reconocido,0.5028,0.1257,0.0449,0.3105,0.016
+obj07_test_nat-blanco_plano_v1_f0009.jpg,obj07,plano,obj02,0.4247,no reconocido,0.2247,0.4247,0.1684,0.1555,0.0267
+obj07_test_nat-blanco_plano_v1_f0010.jpg,obj07,plano,obj02,0.428,no reconocido,0.2609,0.428,0.1899,0.116,0.0051
+obj07_test_nat-blanco_plano_v1_f0011.jpg,obj07,plano,obj02,0.4627,no reconocido,0.2175,0.4627,0.0173,0.3,0.0024
+obj07_test_nat-blanco_plano_v1_f0012.jpg,obj07,plano,obj01,0.8971,obj01,0.8971,0.0618,0.0157,0.0212,0.0041
+obj07_test_nat-blanco_plano_v1_f0013.jpg,obj07,plano,obj01,0.7701,no reconocido,0.7701,0.157,0.016,0.0502,0.0067
+obj07_test_nat-blanco_plano_v1_f0014.jpg,obj07,plano,obj02,0.558,no reconocido,0.2461,0.558,0.0179,0.172,0.0059
+obj07_test_nat-blanco_plano_v1_f0015.jpg,obj07,plano,obj04,0.5671,no reconocido,0.11,0.2994,0.021,0.5671,0.0025
+obj07_test_nat-blanco_plano_v1_f0016.jpg,obj07,plano,obj02,0.6719,no reconocido,0.1415,0.6719,0.0077,0.1785,0.0005
+obj07_test_nat-blanco_plano_v1_f0017.jpg,obj07,plano,obj04,0.8753,obj04,0.0631,0.0546,0.0033,0.8753,0.0038
+obj07_test_nat-blanco_plano_v1_f0018.jpg,obj07,plano,obj04,0.4441,no reconocido,0.2694,0.2347,0.036,0.4441,0.0158
+obj07_test_nat-blanco_plano_v1_f0019.jpg,obj07,plano,obj04,0.8598,obj04,0.0074,0.1228,0.0059,0.8598,0.0041
+obj07_test_nat-blanco_plano_v1_f0020.jpg,obj07,plano,obj04,0.9281,obj04,0.0078,0.0526,0.0045,0.9281,0.007
+obj07_test_nat-blanco_plano_v1_f0021.jpg,obj07,plano,obj04,0.6932,no reconocido,0.0146,0.2431,0.0359,0.6932,0.0133
+obj07_test_nat-blanco_plano_v1_f0022.jpg,obj07,plano,obj04,0.9363,obj04,0.001,0.0038,0.0158,0.9363,0.043
+obj07_test_nat-blanco_plano_v1_f0023.jpg,obj07,plano,obj04,0.9746,obj04,0.0055,0.0124,0.0045,0.9746,0.003
+obj07_test_nat-blanco_plano_v1_f0024.jpg,obj07,plano,obj04,0.5976,no reconocido,0.1381,0.0979,0.053,0.5976,0.1132
+obj07_test_nat-blanco_plano_v1_f0025.jpg,obj07,plano,obj04,0.8229,obj04,0.0933,0.0292,0.0113,0.8229,0.0434
+obj07_test_nat-blanco_plano_v1_f0026.jpg,obj07,plano,obj04,0.9874,obj04,0.0046,0.0019,0.0009,0.9874,0.0051
+obj07_test_nat-blanco_plano_v1_f0027.jpg,obj07,plano,obj04,0.7762,no reconocido,0.0633,0.0194,0.053,0.7762,0.0881
+obj07_test_nat-blanco_plano_v1_f0028.jpg,obj07,plano,obj01,0.5117,no reconocido,0.5117,0.1767,0.1686,0.1215,0.0215
+obj07_test_nat-blanco_plano_v1_f0029.jpg,obj07,plano,obj01,0.468,no reconocido,0.468,0.3905,0.0211,0.1144,0.006
+obj07_test_nat-blanco_plano_v1_f0030.jpg,obj07,plano,obj01,0.403,no reconocido,0.403,0.3335,0.1007,0.1508,0.0119
+obj07_test_nat-blanco_plano_v1_f0031.jpg,obj07,plano,obj02,0.5377,no reconocido,0.2174,0.5377,0.0924,0.1443,0.0082
+obj07_test_nat-blanco_vert_v1_f0001.jpg,obj07,vert,obj02,0.9537,obj02,0.0332,0.9537,0.0095,0.0028,0.0009
+obj07_test_nat-blanco_vert_v1_f0002.jpg,obj07,vert,obj02,0.9403,obj02,0.0394,0.9403,0.0185,0.0015,0.0003
+obj07_test_nat-blanco_vert_v1_f0003.jpg,obj07,vert,obj02,0.8039,no reconocido,0.1775,0.8039,0.0115,0.0062,0.0009
+obj07_test_nat-blanco_vert_v1_f0004.jpg,obj07,vert,obj02,0.8893,obj02,0.0887,0.8893,0.0201,0.0017,0.0003
+obj07_test_nat-blanco_vert_v1_f0005.jpg,obj07,vert,obj02,0.9043,obj02,0.0634,0.9043,0.0303,0.0013,0.0007
+obj07_test_nat-blanco_vert_v1_f0006.jpg,obj07,vert,obj02,0.8555,obj02,0.0967,0.8555,0.0465,0.0009,0.0005
+obj07_test_nat-blanco_vert_v1_f0007.jpg,obj07,vert,obj02,0.8423,obj02,0.1337,0.8423,0.0228,0.0008,0.0004
+obj07_test_nat-blanco_vert_v1_f0008.jpg,obj07,vert,obj02,0.8727,obj02,0.0937,0.8727,0.0275,0.0049,0.0012
+obj07_test_nat-blanco_vert_v1_f0009.jpg,obj07,vert,obj02,0.7685,no reconocido,0.1648,0.7685,0.0496,0.0121,0.005
+obj07_test_nat-blanco_vert_v1_f0010.jpg,obj07,vert,obj02,0.9358,obj02,0.0402,0.9358,0.0101,0.0129,0.0009
+obj07_test_nat-blanco_vert_v1_f0011.jpg,obj07,vert,obj02,0.6375,no reconocido,0.2382,0.6375,0.1069,0.0041,0.0133
+obj07_test_nat-blanco_vert_v1_f0012.jpg,obj07,vert,obj02,0.6905,no reconocido,0.1102,0.6905,0.1928,0.0022,0.0044
+obj07_test_nat-blanco_vert_v1_f0013.jpg,obj07,vert,obj02,0.6339,no reconocido,0.1852,0.6339,0.1668,0.0067,0.0075
+obj07_test_nat-blanco_vert_v1_f0014.jpg,obj07,vert,obj02,0.8268,obj02,0.1123,0.8268,0.0583,0.0011,0.0016
+obj07_test_nat-blanco_vert_v1_f0015.jpg,obj07,vert,obj02,0.526,no reconocido,0.4462,0.526,0.0272,0.0003,0.0004
+obj07_test_nat-blanco_vert_v1_f0016.jpg,obj07,vert,obj02,0.8634,obj02,0.1057,0.8634,0.0296,0.0009,0.0003
+obj07_test_nat-blanco_vert_v1_f0017.jpg,obj07,vert,obj02,0.9606,obj02,0.0316,0.9606,0.0069,0.0008,0.0002
+obj07_test_nat-blanco_vert_v1_f0018.jpg,obj07,vert,obj02,0.9498,obj02,0.0467,0.9498,0.0028,0.0006,0.0002
+obj07_test_nat-blanco_vert_v1_f0019.jpg,obj07,vert,obj02,0.9344,obj02,0.0512,0.9344,0.008,0.0049,0.0015
+obj07_test_nat-blanco_vert_v1_f0020.jpg,obj07,vert,obj02,0.9528,obj02,0.0406,0.9528,0.0054,0.001,0.0002
+obj07_test_nat-blanco_vert_v1_f0021.jpg,obj07,vert,obj02,0.9493,obj02,0.0314,0.9493,0.0188,0.0003,0.0002
+obj07_test_nat-blanco_vert_v1_f0022.jpg,obj07,vert,obj02,0.8362,obj02,0.1325,0.8362,0.0287,0.002,0.0006
+obj07_test_nat-blanco_vert_v1_f0023.jpg,obj07,vert,obj02,0.9232,obj02,0.059,0.9232,0.0113,0.0038,0.0027
+obj07_test_nat-blanco_vert_v1_f0024.jpg,obj07,vert,obj02,0.9096,obj02,0.0686,0.9096,0.0183,0.0029,0.0006
+obj07_test_nat-blanco_vert_v1_f0025.jpg,obj07,vert,obj02,0.8981,obj02,0.0851,0.8981,0.016,0.0005,0.0002
+obj07_test_nat-blanco_vert_v1_f0026.jpg,obj07,vert,obj02,0.5706,no reconocido,0.4106,0.5706,0.0183,0.0002,0.0003
+obj07_test_nat-blanco_vert_v1_f0027.jpg,obj07,vert,obj02,0.8528,obj02,0.1267,0.8528,0.0167,0.0025,0.0014
+obj07_test_nat-blanco_vert_v1_f0028.jpg,obj07,vert,obj02,0.8489,obj02,0.1047,0.8489,0.0392,0.0061,0.0011
+obj07_test_nat-blanco_vert_v1_f0029.jpg,obj07,vert,obj02,0.7032,no reconocido,0.1842,0.7032,0.1067,0.0048,0.001
+obj07_test_nat-blanco_vert_v1_f0030.jpg,obj07,vert,obj02,0.5807,no reconocido,0.1271,0.5807,0.286,0.0012,0.0051
+obj08_test_nat-blanco_plano_v1_f0001.jpg,obj08,plano,obj03,0.4797,no reconocido,0.0891,0.3819,0.4797,0.0112,0.0381
+obj08_test_nat-blanco_plano_v1_f0002.jpg,obj08,plano,obj03,0.5322,no reconocido,0.2458,0.208,0.5322,0.0035,0.0105
+obj08_test_nat-blanco_plano_v1_f0003.jpg,obj08,plano,obj03,0.6234,no reconocido,0.0928,0.2774,0.6234,0.0011,0.0052
+obj08_test_nat-blanco_plano_v1_f0004.jpg,obj08,plano,obj02,0.5827,no reconocido,0.2079,0.5827,0.2062,0.0011,0.0021
+obj08_test_nat-blanco_plano_v1_f0005.jpg,obj08,plano,obj02,0.517,no reconocido,0.304,0.517,0.1774,0.001,0.0006
+obj08_test_nat-blanco_plano_v1_f0006.jpg,obj08,plano,obj03,0.5345,no reconocido,0.4131,0.0498,0.5345,0.0005,0.0022
+obj08_test_nat-blanco_plano_v1_f0007.jpg,obj08,plano,obj03,0.8115,no reconocido,0.1477,0.0391,0.8115,0.0002,0.0016
+obj08_test_nat-blanco_plano_v1_f0008.jpg,obj08,plano,obj02,0.3689,no reconocido,0.322,0.3689,0.3043,0.0005,0.0044
+obj08_test_nat-blanco_plano_v1_f0009.jpg,obj08,plano,obj02,0.4365,no reconocido,0.4361,0.4365,0.1173,0.0034,0.0067
+obj08_test_nat-blanco_plano_v1_f0010.jpg,obj08,plano,obj01,0.4747,no reconocido,0.4747,0.2207,0.3003,0.0014,0.003
+obj08_test_nat-blanco_plano_v1_f0011.jpg,obj08,plano,obj01,0.5587,no reconocido,0.5587,0.4066,0.032,0.0015,0.0012
+obj08_test_nat-blanco_plano_v1_f0012.jpg,obj08,plano,obj01,0.4125,no reconocido,0.4125,0.3384,0.2476,0.0007,0.0007
+obj08_test_nat-blanco_plano_v1_f0013.jpg,obj08,plano,obj02,0.4582,no reconocido,0.4424,0.4582,0.0976,0.0009,0.001
+obj08_test_nat-blanco_plano_v1_f0014.jpg,obj08,plano,obj02,0.5386,no reconocido,0.2494,0.5386,0.2063,0.0038,0.002
+obj08_test_nat-blanco_plano_v1_f0015.jpg,obj08,plano,obj03,0.4201,no reconocido,0.2993,0.2561,0.4201,0.0097,0.0148
+obj08_test_nat-blanco_plano_v1_f0016.jpg,obj08,plano,obj02,0.7471,no reconocido,0.1933,0.7471,0.0559,0.0028,0.0009
+obj08_test_nat-blanco_plano_v1_f0017.jpg,obj08,plano,obj02,0.4812,no reconocido,0.3847,0.4812,0.1255,0.0067,0.0019
+obj08_test_nat-blanco_plano_v1_f0018.jpg,obj08,plano,obj02,0.6731,no reconocido,0.1872,0.6731,0.123,0.0147,0.0021
+obj08_test_nat-blanco_plano_v1_f0019.jpg,obj08,plano,obj02,0.754,no reconocido,0.1168,0.754,0.0527,0.072,0.0046
+obj08_test_nat-blanco_plano_v1_f0020.jpg,obj08,plano,obj02,0.8243,obj02,0.1258,0.8243,0.0342,0.0142,0.0014
+obj08_test_nat-blanco_plano_v1_f0021.jpg,obj08,plano,obj02,0.7185,no reconocido,0.0804,0.7185,0.0565,0.1268,0.0178
+obj08_test_nat-blanco_plano_v1_f0022.jpg,obj08,plano,obj02,0.7459,no reconocido,0.1717,0.7459,0.0436,0.0325,0.0063
+obj08_test_nat-blanco_plano_v1_f0023.jpg,obj08,plano,obj02,0.6618,no reconocido,0.1064,0.6618,0.1668,0.0388,0.0262
+obj08_test_nat-blanco_plano_v1_f0024.jpg,obj08,plano,obj02,0.6291,no reconocido,0.0951,0.6291,0.2309,0.0239,0.0209
+obj08_test_nat-blanco_plano_v1_f0025.jpg,obj08,plano,obj03,0.5363,no reconocido,0.1092,0.2987,0.5363,0.0239,0.0318
+obj08_test_nat-blanco_plano_v1_f0026.jpg,obj08,plano,obj03,0.5008,no reconocido,0.099,0.3253,0.5008,0.0246,0.0502
+obj08_test_nat-blanco_plano_v1_f0027.jpg,obj08,plano,obj03,0.7294,no reconocido,0.0413,0.1475,0.7294,0.0032,0.0786
+obj08_test_nat-blanco_plano_v1_f0028.jpg,obj08,plano,obj03,0.7502,no reconocido,0.0443,0.1842,0.7502,0.0019,0.0194
+obj08_test_nat-blanco_plano_v1_f0029.jpg,obj08,plano,obj02,0.5672,no reconocido,0.2258,0.5672,0.2018,0.0021,0.0031
+obj08_test_nat-blanco_plano_v1_f0030.jpg,obj08,plano,obj03,0.4929,no reconocido,0.2031,0.3028,0.4929,0.0003,0.0009
+obj08_test_nat-blanco_vert_v1_f0001.jpg,obj08,vert,obj02,0.7579,no reconocido,0.1999,0.7579,0.0358,0.0033,0.003
+obj08_test_nat-blanco_vert_v1_f0002.jpg,obj08,vert,obj02,0.8341,obj02,0.1129,0.8341,0.0467,0.0038,0.0025
+obj08_test_nat-blanco_vert_v1_f0003.jpg,obj08,vert,obj02,0.793,no reconocido,0.1098,0.793,0.0924,0.0021,0.0028
+obj08_test_nat-blanco_vert_v1_f0004.jpg,obj08,vert,obj02,0.9303,obj02,0.0317,0.9303,0.0368,0.0007,0.0005
+obj08_test_nat-blanco_vert_v1_f0005.jpg,obj08,vert,obj02,0.8904,obj02,0.0815,0.8904,0.0276,0.0003,0.0002
+obj08_test_nat-blanco_vert_v1_f0006.jpg,obj08,vert,obj02,0.8937,obj02,0.0938,0.8937,0.0122,0.0002,0.0002
+obj08_test_nat-blanco_vert_v1_f0007.jpg,obj08,vert,obj02,0.7827,no reconocido,0.2022,0.7827,0.0147,0.0002,0.0002
+obj08_test_nat-blanco_vert_v1_f0008.jpg,obj08,vert,obj02,0.8519,obj02,0.1304,0.8519,0.0174,0.0001,0.0002
+obj08_test_nat-blanco_vert_v1_f0009.jpg,obj08,vert,obj02,0.8768,obj02,0.1133,0.8768,0.0091,0.0005,0.0002
+obj08_test_nat-blanco_vert_v1_f0010.jpg,obj08,vert,obj02,0.7599,no reconocido,0.1998,0.7599,0.0396,0.0003,0.0004
+obj08_test_nat-blanco_vert_v1_f0011.jpg,obj08,vert,obj02,0.7626,no reconocido,0.1446,0.7626,0.0916,0.0003,0.0008
+obj08_test_nat-blanco_vert_v1_f0012.jpg,obj08,vert,obj02,0.8423,obj02,0.1261,0.8423,0.0275,0.0022,0.0019
+obj08_test_nat-blanco_vert_v1_f0013.jpg,obj08,vert,obj02,0.8619,obj02,0.1215,0.8619,0.0162,0.0002,0.0003
+obj08_test_nat-blanco_vert_v1_f0014.jpg,obj08,vert,obj02,0.8517,obj02,0.1376,0.8517,0.0104,0.0001,0.0001
+obj08_test_nat-blanco_vert_v1_f0015.jpg,obj08,vert,obj01,0.6038,no reconocido,0.6038,0.3409,0.0542,0.0003,0.0008
+obj08_test_nat-blanco_vert_v1_f0016.jpg,obj08,vert,obj01,0.6116,no reconocido,0.6116,0.269,0.1182,0.0001,0.0011
+obj08_test_nat-blanco_vert_v1_f0017.jpg,obj08,vert,obj01,0.5934,no reconocido,0.5934,0.3521,0.0539,0.0002,0.0004
+obj08_test_nat-blanco_vert_v1_f0018.jpg,obj08,vert,obj02,0.89,obj02,0.0858,0.89,0.0231,0.0005,0.0006
+obj08_test_nat-blanco_vert_v1_f0019.jpg,obj08,vert,obj02,0.9492,obj02,0.0223,0.9492,0.0269,0.0012,0.0005
+obj08_test_nat-blanco_vert_v1_f0020.jpg,obj08,vert,obj02,0.7712,no reconocido,0.1844,0.7712,0.0438,0.0002,0.0003
+obj08_test_nat-blanco_vert_v1_f0021.jpg,obj08,vert,obj02,0.7974,no reconocido,0.1664,0.7974,0.0341,0.0012,0.0008
+obj08_test_nat-blanco_vert_v1_f0022.jpg,obj08,vert,obj02,0.775,no reconocido,0.215,0.775,0.0093,0.0005,0.0002
+obj08_test_nat-blanco_vert_v1_f0023.jpg,obj08,vert,obj02,0.774,no reconocido,0.2214,0.774,0.0045,0.0,0.0
+obj08_test_nat-blanco_vert_v1_f0024.jpg,obj08,vert,obj02,0.8506,obj02,0.147,0.8506,0.0022,0.0001,0.0
+obj08_test_nat-blanco_vert_v1_f0025.jpg,obj08,vert,obj02,0.8859,obj02,0.1069,0.8859,0.007,0.0001,0.0001
+obj08_test_nat-blanco_vert_v1_f0026.jpg,obj08,vert,obj02,0.8746,obj02,0.0834,0.8746,0.04,0.0008,0.0012
+obj08_test_nat-blanco_vert_v1_f0027.jpg,obj08,vert,obj02,0.918,obj02,0.0449,0.918,0.0358,0.0007,0.0005
+obj08_test_nat-blanco_vert_v1_f0028.jpg,obj08,vert,obj02,0.7655,no reconocido,0.1184,0.7655,0.1154,0.0003,0.0003
+obj08_test_nat-blanco_vert_v1_f0029.jpg,obj08,vert,obj01,0.4971,no reconocido,0.4971,0.4381,0.0634,0.0003,0.0012
+obj08_test_nat-blanco_vert_v1_f0030.jpg,obj08,vert,obj02,0.8805,obj02,0.1112,0.8805,0.0081,0.0001,0.0001
+obj08_test_nat-blanco_vert_v1_f0031.jpg,obj08,vert,obj02,0.6008,no reconocido,0.378,0.6008,0.0207,0.0002,0.0004

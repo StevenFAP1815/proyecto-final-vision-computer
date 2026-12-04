@@ -1,0 +1,41 @@
+{
+  "threshold": 0.82,
+  "images": 302,
+  "conditions": {
+    "original": {
+      "accuracy_closed_set": 0.7848,
+      "accepted_and_correct": 0.4172,
+      "accepted_rate": 0.4238
+    },
+    "luz_oscura_x0.5": {
+      "accuracy_closed_set": 0.7881,
+      "accepted_and_correct": 0.4305,
+      "accepted_rate": 0.4437
+    },
+    "luz_brillante_x1.5": {
+      "accuracy_closed_set": 0.8013,
+      "accepted_and_correct": 0.4238,
+      "accepted_rate": 0.4305
+    },
+    "rotacion_30": {
+      "accuracy_closed_set": 0.6755,
+      "accepted_and_correct": 0.3377,
+      "accepted_rate": 0.3444
+    },
+    "rotacion_60": {
+      "accuracy_closed_set": 0.5894,
+      "accepted_and_correct": 0.2318,
+      "accepted_rate": 0.255
+    },
+    "oclusion_25": {
+      "accuracy_closed_set": 0.4735,
+      "accepted_and_correct": 0.096,
+      "accepted_rate": 0.096
+    },
+    "oclusion_50": {
+      "accuracy_closed_set": 0.2417,
+      "accepted_and_correct": 0.0,
+      "accepted_rate": 0.0
+    }
+  }
+}

@@ -1,0 +1,11 @@
+true,predicted,images
+obj01,obj02,19
+obj02,obj03,9
+obj01,obj03,8
+obj02,obj01,8
+obj06,obj03,7
+obj03,obj02,4
+obj04,obj06,4
+obj04,obj02,4
+obj03,obj01,1
+obj06,obj01,1
