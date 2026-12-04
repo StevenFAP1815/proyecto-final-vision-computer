@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "environment": "Odontología",
+  "products": [
+    {
+      "code": "obj01",
+      "name": "Tallador de Hollenback (n.º 3)",
+      "category": "Instrumental de operatoria dental / Restauración",
+      "usage": "Talla la anatomía oclusal (surcos, fosas y cúspides) y retira excesos de amalgama, resinas o cementos provisionales antes de que endurezcan.",
+      "material": "Acero inoxidable quirúrgico",
+      "sterilization": "Autoclave a vapor (121 °C – 134 °C).",
+      "precautions": "No utilizar para hacer palanca ni raspar superficies metálicas o cerámicas duras. Evitar dejar restos de cemento o amalgama fraguados sobre las hojas afiladas.",
+      "maintenance": "Limpiar inmediatamente con gasa humedecida en alcohol antes de que fragüe el material, lavar con cepillo suave, secar bien y revisar el filo de las hojas.",
+      "in_app": true,
+      "source": ""
+    },
+    {
+      "code": "obj02",
+      "name": "Espátula para cera n.º 7 (tipo Lecron)",
+      "category": "Instrumental de laboratorio / Rehabilitación oral y prótesis",
+      "usage": "La hoja corta talla cera o compuestos de modelar; la cucharilla recoge y gotea cera derretida en encerados diagnósticos y confección de prótesis.",
+      "material": "Acero inoxidable",
+      "sterilization": "Autoclave a vapor (121 °C – 134 °C) tras eliminar por completo la cera.",
+      "precautions": "No calentar el mango ni sobrecalentar la punta al rojo vivo en el mechero, porque destempla el acero. No meterla al autoclave con restos de cera adheridos.",
+      "maintenance": "Calentar suavemente la punta y limpiar la cera con gasa o papel absorbente antes de lavar con detergente enzimático, cepillar y secar.",
+      "in_app": true,
+      "source": ""
+    },
+    {
+      "code": "obj03",
+      "name": "Espátula para resina compuesta (titanio dorado)",
+      "category": "Instrumental de operatoria estética / Restauración",
+      "usage": "Lleva, adapta, condensa y esculpe resinas compuestas (composites) en cavidades dentales antes de la fotopolimerización.",
+      "material": "Acero inoxidable con recubrimiento de nitruro de titanio en las puntas",
+      "sterilization": "Autoclave a vapor (121 °C – 134 °C).",
+      "precautions": "No frotar las puntas doradas con fibras abrasivas, cepillos metálicos ni productos químicos agresivos que rayen o levanten el recubrimiento de titanio.",
+      "maintenance": "Limpiar los restos de resina sin polimerizar con gasa y alcohol isopropílico inmediatamente después de cada incremento, lavar con detergente neutro y secar.",
+      "in_app": true,
+      "source": ""
+    },
+    {
+      "code": "obj04",
+      "name": "Pinza perforadora de dique de goma (Ainsworth)",
+      "category": "Instrumental de aislamiento absoluto",
+      "usage": "Realiza perforaciones circulares de distintos diámetros en el dique de goma para aislar piezas dentales durante endodoncias y operatoria dental.",
+      "material": "Acero inoxidable quirúrgico",
+      "sterilization": "Autoclave a vapor (121 °C – 134 °C) en bolsa sellada.",
+      "precautions": "No perforar materiales duros distintos al látex o nitrilo; evitar el contacto prolongado con hipoclorito de sodio o soluciones cloradas, que corroen el punzón y la platina.",
+      "maintenance": "Limpiar restos de goma tras su uso, secar minuciosamente antes de esterilizar y aplicar lubricante quirúrgico en la bisagra y el resorte periódicamente.",
+      "in_app": true,
+      "source": ""
+    },
+    {
+      "code": "obj05",
+      "name": "Pinza portagrapas (Palmer / Brewer)",
+      "category": "Instrumental de aislamiento absoluto",
+      "usage": "Abre, transporta, posiciona y retira las grapas metálicas sobre el cuello dental para fijar el dique de goma en operatoria y endodoncia.",
+      "material": "Acero inoxidable quirúrgico",
+      "sterilization": "Autoclave a vapor (121 °C – 134 °C).",
+      "precautions": "No forzar la apertura más allá del límite elástico de la grapa ni golpear las puntas activas. Evitar la inmersión prolongada en líquidos desinfectantes ácidos o clorados.",
+      "maintenance": "Retirar residuos, revisar que las muescas de las puntas no estén desgastadas y lubricar el eje central, el resorte y la barra deslizante de bloqueo.",
+      "in_app": false,
+      "source": ""
+    },
+    {
+      "code": "obj06",
+      "name": "Fórceps dental de extracción (n.º 150 / Universal superior)",
+      "category": "Instrumental quirúrgico / Exodoncia",
+      "usage": "Sujeta, luxa y extrae dientes anteriores y premolares del maxilar superior durante procedimientos de cirugía oral y exodoncia.",
+      "material": "Acero inoxidable quirúrgico",
+      "sterilization": "Autoclave a vapor (121 °C – 134 °C) previo lavado y desinfección.",
+      "precautions": "No utilizarlo como palanca sobre el hueso alveolar ni dejarlo sumergido en suero fisiológico, sangre seca o desinfectantes corrosivos (como lejía), ya que oxidan la articulación.",
+      "maintenance": "Lavar con detergente enzimático inmediatamente tras la cirugía usando cepillo suave en la bisagra, secar con aire comprimido y lubricar la articulación antes del autoclavado.",
+      "in_app": true,
+      "source": ""
+    }
+  ]
+}

@@ -1,6 +1,9 @@
 # Bitácora interna del proyecto (no se publica)
 BITACORA.md
 
+# Fotogramas extraídos de los videos (se regeneran con los scripts)
+data/
+
 # Entornos virtuales de Python
 .venv/
 venv/
