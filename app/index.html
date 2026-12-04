@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reconocimiento de instrumental dental</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1>Instrumental dental</h1>
+    <p>Fotografía un instrumento para ver su ficha.</p>
+  </header>
+
+  <main>
+    <!-- Pantalla 1: captura -->
+    <section id="capture-screen" class="screen">
+      <div class="viewer">
+        <video id="camera" autoplay playsinline muted></video>
+        <p id="camera-message" class="viewer-message" hidden></p>
+      </div>
+      <div class="actions">
+        <button id="capture-button" class="button primary" disabled>Tomar foto</button>
+        <label class="button secondary">
+          Subir imagen
+          <input id="upload-input" type="file" accept="image/*" hidden>
+        </label>
+      </div>
+      <p id="status" class="status">Cargando el modelo…</p>
+    </section>
+
+    <!-- Pantalla 2: resultado -->
+    <section id="result-screen" class="screen" hidden>
+      <canvas id="photo" class="photo"></canvas>
+
+      <div id="recognized" hidden>
+        <p class="eyebrow">Instrumento reconocido</p>
+        <h2 id="product-name"></h2>
+        <p id="product-category" class="category"></p>
+        <dl id="product-fields" class="fields"></dl>
+        <details class="sources">
+          <summary>Fuentes</summary>
+          <ul id="product-sources"></ul>
+        </details>
+      </div>
+
+      <div id="not-recognized" class="not-recognized" hidden>
+        <h2>Producto no reconocido</h2>
+        <p>La confianza no alcanza el umbral. Puede que el instrumento no esté entre los que reconoce la aplicación, o que la foto no sea clara. Intenta con otra foto: un solo instrumento, completo y bien iluminado.</p>
+      </div>
+
+      <div class="confidence">
+        <div class="confidence-label">
+          <span>Confianza</span>
+          <strong id="confidence-value"></strong>
+        </div>
+        <div class="confidence-bar"><div id="confidence-fill"></div><div id="threshold-mark"></div></div>
+        <p id="confidence-detail" class="confidence-detail"></p>
+      </div>
+
+      <button id="scan-again-button" class="button primary wide">Escanear otro producto</button>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
