@@ -85,6 +85,18 @@ Resultado: el soporte y los muebles aparecen en los 20 videos `vert` y en ningú
 
 Los videos de obj05 de la sesión A (`train`) existen, pero no se usan para entrenar: obj05 se reserva como objeto desconocido.
 
+## Extracción de fotogramas
+
+```
+python scripts/extract_frames.py --videos-dir <carpeta de los videos>
+```
+
+- **Tasa: 1 fotograma por segundo.** En un segundo la cámara gira lo suficiente para que dos fotogramas seguidos muestren el instrumento desde un ángulo distinto. Con tasas mayores se obtendrían muchas imágenes casi idénticas, que aumentan el número de muestras sin aportar información nueva. Cada video de unos 30 s produce entre 30 y 32 fotogramas, y cada clase reúne unos 60 por partición.
+- **Tamaño: lado corto de 512 píxeles**, con la relación de aspecto original. Conserva el detalle necesario para la entrada del modelo (224 píxeles) y ocupa unos 46 MB en total.
+- **Orientación:** ffmpeg aplica la rotación guardada en cada video, de modo que todos los fotogramas quedan derechos. Hay fotogramas verticales (512 × 910) y horizontales (910 × 512).
+- **Salida:** `data/frames/{split}/{code}/{video}_fNNNN.jpg`. Esta carpeta no se incluye en el repositorio; se regenera con el script.
+- **Objetos desconocidos:** los videos de obj05 de la sesión A no se extraen, para que el modelo no vea nunca este objeto durante el entrenamiento.
+
 ## Limitaciones conocidas
 
 1. **Luz y fondo cambian a la vez entre sesiones.** No se puede separar el efecto de la iluminación del efecto del fondo.
