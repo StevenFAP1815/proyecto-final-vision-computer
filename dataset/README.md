@@ -128,6 +128,27 @@ Para comprobar que el script detecta errores, se copió un fotograma de entrenam
 
 Las cinco clases de la aplicación están equilibradas: entre 60 y 62 imágenes por partición.
 
+## Aumento de datos
+
+El aumento de datos se aplica solo a las imágenes de entrenamiento, al vuelo en cada época: no se guardan imágenes nuevas y el modelo ve una variante distinta de cada fotograma en cada pasada. Validación y prueba se usan sin modificar, porque deben representar fotografías reales.
+
+Cada transformación responde a una diferencia concreta entre el entrenamiento y las condiciones de uso:
+
+| Transformación | Parámetros | Diferencia que compensa |
+|---|---|---|
+| Cambio de color (`ColorJitter`) | brillo 0,4 · contraste 0,4 · saturación 0,3 · tono 0,05 | El entrenamiento solo tiene luz cálida; validación, prueba y la aplicación tienen luz natural o combinada. La cámara automática varía además la exposición. |
+| Escala de grises (`RandomGrayscale`) | p = 0,2 | Reduce la dependencia de la dominante cálida y del color de las cintas, y obliga al modelo a apoyarse en la forma. |
+| Recorte aleatorio (`RandomResizedCrop`) | 224 px, área 70–100 % | Distancia variable al grabar a mano y encuadre distinto en la aplicación. El mínimo de 70 % evita recortes que dejen fuera los instrumentos pequeños de las tomas `plano`. |
+| Espejo horizontal (`RandomHorizontalFlip`) | p = 0,5 | Cada video cubre unos 180°: la imagen espejo aproxima la mitad no grabada. |
+| Rotación (`RandomRotation`) | ±15° | Inclinación del teléfono al sostenerlo a mano. |
+| Desenfoque (`GaussianBlur`) | p = 0,2, núcleo de 5 px | Fotografías movidas o desenfocadas. |
+
+No se aplican:
+
+- **Espejo vertical:** un instrumento invertido no es una vista que el usuario fotografíe.
+- **Mezcla de imágenes (Mixup, CutMix):** complejidad adicional sin una diferencia del dataset que la justifique.
+- **Sustitución del fondo:** exigiría segmentar el instrumento. El fondo negro del entrenamiento queda como limitación.
+
 ## Limitaciones conocidas
 
 1. **Luz y fondo cambian a la vez entre sesiones.** No se puede separar el efecto de la iluminación del efecto del fondo.
