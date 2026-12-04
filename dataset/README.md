@@ -56,6 +56,26 @@ objNN_{train|val|test}_{condición}_{plano|vert}_vN_fNNNN.jpg   (fotogramas)
 - `condición`: `cal-negro` (sesión A), `nat-blanco` (sesión B) o `comb-azul` (sesión C).
 - Todo en minúsculas, sin espacios ni acentos. El código `objNN` une los videos, las etiquetas y las fichas de `products/products.json`.
 
+## Archivo `labels.csv`
+
+Una fila por video. Se genera con:
+
+```
+python scripts/create_labels.py --videos-dir <carpeta de los videos>
+```
+
+| Columna | Origen | Descripción |
+|---|---|---|
+| `video` | nombre | Nombre del video sin extensión. |
+| `code`, `split`, `condition`, `orientation`, `take` | nombre | Código del objeto, partición (`train`, `val`, `test`), condición de la sesión, tipo de toma (`plano`, `vert`) y número de toma. |
+| `product`, `in_app` | `products/products.json` | Nombre del instrumento y si es una clase de la aplicación. Vacío y `False` para obj07 y obj08, que no tienen ficha. |
+| `width`, `height`, `rotation` | ffprobe | Resolución codificada y rotación guardada por el teléfono. |
+| `frame_width`, `frame_height` | calculado | Tamaño de los fotogramas una vez aplicada la rotación. |
+| `duration_s`, `fps`, `creation_time_utc` | ffprobe | Duración, fotogramas por segundo y hora de grabación (UTC). |
+| `support_visible`, `background_objects` | revisión manual | Si se ve el soporte y si aparecen otros objetos en el fondo. El script conserva estos valores al volver a ejecutarse. |
+
+Los videos de obj05 de la sesión A (`train`) existen, pero no se usan para entrenar: obj05 se reserva como objeto desconocido.
+
 ## Limitaciones conocidas
 
 1. **Luz y fondo cambian a la vez entre sesiones.** No se puede separar el efecto de la iluminación del efecto del fondo.
