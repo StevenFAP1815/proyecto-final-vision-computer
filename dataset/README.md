@@ -72,7 +72,16 @@ python scripts/create_labels.py --videos-dir <carpeta de los videos>
 | `width`, `height`, `rotation` | ffprobe | Resolución codificada y rotación guardada por el teléfono. |
 | `frame_width`, `frame_height` | calculado | Tamaño de los fotogramas una vez aplicada la rotación. |
 | `duration_s`, `fps`, `creation_time_utc` | ffprobe | Duración, fotogramas por segundo y hora de grabación (UTC). |
-| `support_visible`, `background_objects` | revisión manual | Si se ve el soporte y si aparecen otros objetos en el fondo. El script conserva estos valores al volver a ejecutarse. |
+| `support_visible`, `background_objects` | revisión manual | `si`/`no`. El script conserva estos valores al volver a ejecutarse. |
+
+### Revisión manual
+
+Cada video se revisó con cinco fotogramas repartidos a lo largo de su duración.
+
+- `support_visible`: `si` si el rollo de papel aparece en algún fotograma.
+- `background_objects`: `si` si aparece algún objeto distinto del instrumento, el soporte y el fondo de la sesión (muebles, mochila, calzado). Los fragmentos de piso visibles en el borde del fondo no se cuentan.
+
+Resultado: el soporte y los muebles aparecen en los 20 videos `vert` y en ningún video `plano`. Como cada clase tiene los mismos tipos de toma, estos elementos no distinguen una clase de otra. Tres videos `plano` muestran un objeto en el borde: `obj04_train_cal-negro_plano_v1` (calzado), `obj05_val_comb-azul_plano_v1` y `obj06_val_comb-azul_plano_v1` (mochila).
 
 Los videos de obj05 de la sesión A (`train`) existen, pero no se usan para entrenar: obj05 se reserva como objeto desconocido.
 
