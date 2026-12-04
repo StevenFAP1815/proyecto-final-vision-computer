@@ -1,0 +1,10 @@
+{
+  "threshold": 0.82,
+  "criterion": "max mean(known accepted and correct, unknown rejected) on validation",
+  "validation_known_images": 303,
+  "validation_unknown_images": 61,
+  "unknown_code": "obj05",
+  "known_ok_at_threshold": 0.2739,
+  "unknown_rejected_at_threshold": 0.8525,
+  "validation_accuracy_without_threshold": 0.6634
+}
