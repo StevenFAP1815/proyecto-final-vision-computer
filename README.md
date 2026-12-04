@@ -39,6 +39,16 @@ python -m scripts.calibrate_threshold
 python -m scripts.export_onnx
 ```
 
+Pruebas sobre el conjunto de prueba (resultados en `results/`):
+
+```
+python -m scripts.evaluate
+python -m scripts.baseline_embeddings
+python -m scripts.latency
+python -m scripts.robustness
+python -m scripts.error_analysis
+```
+
 Para usar la aplicación en local:
 
 ```

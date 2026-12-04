@@ -63,7 +63,7 @@ Línea base sin entrenamiento: la misma red MobileNetV3-Large con sus pesos de I
 | Exactitud con umbral | 17,6 % | **41,7 %** |
 | Rechazo de desconocidos | **55,2 %** | 46,4 % |
 
-El ajuste fino aporta 16 puntos de exactitud. La línea base rechaza algo más de desconocidos, pero porque acepta muy pocas imágenes en general (27 % de las conocidas).
+El ajuste fino eleva la exactitud de 62,6 % a 78,5 %. La línea base rechaza algo más de desconocidos, pero porque acepta muy pocas imágenes en general (27 % de las conocidas).
 
 ## 4. Tiempo de respuesta
 
