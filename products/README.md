@@ -23,7 +23,7 @@
 | `precautions` | texto | Sí | Usos incorrectos y riesgos que se deben evitar. |
 | `maintenance` | texto | Sí | Limpieza y cuidado después del uso. |
 | `in_app` | booleano | No | `true` si el instrumento es una clase que la aplicación reconoce; `false` si se reserva como objeto desconocido. |
-| `source` | texto | No | Referencia del manual o catálogo del que proviene la información. |
+| `sources` | lista de textos | No | Referencias (formato APA) de los catálogos, registros y manuales de los que proviene la información. |
 
 ## Instrumentos
 
@@ -35,3 +35,17 @@
 | obj04 | Pinza perforadora de dique de goma (Ainsworth) | Sí |
 | obj05 | Pinza portagrapas (Palmer / Brewer) | No: objeto desconocido |
 | obj06 | Fórceps de extracción n.º 150 | Sí |
+
+## Fuentes de la información
+
+Los datos de identificación y uso provienen de catálogos y registros de fabricantes. Los datos de esterilización y mantenimiento se apoyan en el manual de reprocesamiento de instrumental manual de Hu-Friedy, que cubre:
+
+- esterilización por vapor a 121 °C (30 min) o a 132–134 °C (4 min);
+- lubricación de los instrumentos articulados antes de esterilizar;
+- prohibición de cepillos metálicos, lana de acero y agentes halogenados, ácidos o alcalinos fuertes.
+
+Para la pinza perforadora se usan además las instrucciones de uso de un perforador de dique estilo Ainsworth. Prohíben la desinfección química y la esterilización en frío.
+
+Las referencias completas de cada instrumento están en el campo `sources` de `products.json`.
+
+Los catálogos corresponden a modelos comerciales del mismo tipo de instrumento, no necesariamente al ejemplar fotografiado.

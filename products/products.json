@@ -12,7 +12,10 @@
       "precautions": "No utilizar para hacer palanca ni raspar superficies metálicas o cerámicas duras. Evitar dejar restos de cemento o amalgama fraguados sobre las hojas afiladas.",
       "maintenance": "Limpiar inmediatamente con gasa humedecida en alcohol antes de que fragüe el material, lavar con cepillo suave, secar bien y revisar el filo de las hojas.",
       "in_app": true,
-      "source": ""
+      "sources": [
+        "Hu-Friedy Mfg. Co., LLC. (2020). #3S Hollenback DE carver, Satin Steel (CVHL3S6) [Registro de dispositivo]. AccessGUDID, U.S. National Library of Medicine. https://accessgudid.nlm.nih.gov/devices/10889950007645",
+        "Hu-Friedy Mfg. Co., LLC. (2026). Reprocessing of Hu-Friedy dental hand instruments and accessories (HF-USA-17664 Rev. 4-2603). https://www.hufriedygroup.com/documents/27019"
+      ]
     },
     {
       "code": "obj02",
@@ -24,7 +27,10 @@
       "precautions": "No calentar el mango ni sobrecalentar la punta al rojo vivo en el mechero, porque destempla el acero. No meterla al autoclave con restos de cera adheridos.",
       "maintenance": "Calentar suavemente la punta y limpiar la cera con gasa o papel absorbente antes de lavar con detergente enzimático, cepillar y secar.",
       "in_app": true,
-      "source": ""
+      "sources": [
+        "Hu-Friedy Mfg. Co., LLC. (s. f.). 7 wax spatula (WS7). Recuperado el 4 de diciembre de 2026, de https://www.hufriedygroup.com/china/en/spatulas/7-wax-spatula",
+        "Hu-Friedy Mfg. Co., LLC. (2026). Reprocessing of Hu-Friedy dental hand instruments and accessories (HF-USA-17664 Rev. 4-2603). https://www.hufriedygroup.com/documents/27019"
+      ]
     },
     {
       "code": "obj03",
@@ -36,7 +42,10 @@
       "precautions": "No frotar las puntas doradas con fibras abrasivas, cepillos metálicos ni productos químicos agresivos que rayen o levanten el recubrimiento de titanio.",
       "maintenance": "Limpiar los restos de resina sin polimerizar con gasa y alcohol isopropílico inmediatamente después de cada incremento, lavar con detergente neutro y secar.",
       "in_app": true,
-      "source": ""
+      "sources": [
+        "Hu-Friedy Mfg. Co., LLC. (s. f.). Goldstein micro placement instrument (TNGMPI). Recuperado el 4 de diciembre de 2026, de https://www.hufriedygroup.com/en/dental-composite-instruments/goldstein-micro-placement-instrument",
+        "Hu-Friedy Mfg. Co., LLC. (2026). Reprocessing of Hu-Friedy dental hand instruments and accessories (HF-USA-17664 Rev. 4-2603). https://www.hufriedygroup.com/documents/27019"
+      ]
     },
     {
       "code": "obj04",
@@ -48,7 +57,11 @@
       "precautions": "No perforar materiales duros distintos al látex o nitrilo; evitar el contacto prolongado con hipoclorito de sodio o soluciones cloradas, que corroen el punzón y la platina.",
       "maintenance": "Limpiar restos de goma tras su uso, secar minuciosamente antes de esterilizar y aplicar lubricante quirúrgico en la bisagra y el resorte periódicamente.",
       "in_app": true,
-      "source": ""
+      "sources": [
+        "Hu-Friedy Mfg. Co., LLC. (s. f.). Ainsworth rubber dam punch (RDPA). Recuperado el 4 de diciembre de 2026, de https://www.hufriedygroup.com/endodontic/rubber-dam-clamps/accessories/ainsworth-rubber-dam-punch",
+        "Coltène/Whaledent. (s. f.). HYGENIC Dental Dam Punch: Instrucciones de uso. https://products.coltene.com/ES/DJ/media/DOC_IFU_20005551-07-23-Punch-eIFU_IND.pdf",
+        "Hu-Friedy Mfg. Co., LLC. (2026). Reprocessing of Hu-Friedy dental hand instruments and accessories (HF-USA-17664 Rev. 4-2603). https://www.hufriedygroup.com/documents/27019"
+      ]
     },
     {
       "code": "obj05",
@@ -60,7 +73,10 @@
       "precautions": "No forzar la apertura más allá del límite elástico de la grapa ni golpear las puntas activas. Evitar la inmersión prolongada en líquidos desinfectantes ácidos o clorados.",
       "maintenance": "Retirar residuos, revisar que las muescas de las puntas no estén desgastadas y lubricar el eje central, el resorte y la barra deslizante de bloqueo.",
       "in_app": false,
-      "source": ""
+      "sources": [
+        "Hu-Friedy Mfg. Co., LLC. (s. f.). 4 rubber dam forceps (RDF4). Recuperado el 4 de diciembre de 2026, de https://www.hufriedygroup.com/en/rubber-dam-clamps-accessories-forceps-rubber-dam-clamps-accessories/4-rubber-dam-forceps",
+        "Hu-Friedy Mfg. Co., LLC. (2026). Reprocessing of Hu-Friedy dental hand instruments and accessories (HF-USA-17664 Rev. 4-2603). https://www.hufriedygroup.com/documents/27019"
+      ]
     },
     {
       "code": "obj06",
@@ -72,7 +88,10 @@
       "precautions": "No utilizarlo como palanca sobre el hueso alveolar ni dejarlo sumergido en suero fisiológico, sangre seca o desinfectantes corrosivos (como lejía), ya que oxidan la articulación.",
       "maintenance": "Lavar con detergente enzimático inmediatamente tras la cirugía usando cepillo suave en la bisagra, secar con aire comprimido y lubricar la articulación antes del autoclavado.",
       "in_app": true,
-      "source": ""
+      "sources": [
+        "Henry Schein Australia. (s. f.). HuFriedyGroup Cryer forceps – Universal – #150 – Uppers (HF-F150). Recuperado el 4 de diciembre de 2026, de https://henryschein.com.au/instruments/surgical/extraction-forceps/forceps-cryer-universal-150-uppers",
+        "Hu-Friedy Mfg. Co., LLC. (2026). Reprocessing of Hu-Friedy dental hand instruments and accessories (HF-USA-17664 Rev. 4-2603). https://www.hufriedygroup.com/documents/27019"
+      ]
     }
   ]
 }
