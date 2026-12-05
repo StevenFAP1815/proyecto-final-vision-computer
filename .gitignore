@@ -27,3 +27,6 @@ desktop.ini
 
 # Archivo auxiliar del generador de informes
 report/figures/_dims.json
+
+# Presentación y guion (material personal de la exposición)
+presentation/
