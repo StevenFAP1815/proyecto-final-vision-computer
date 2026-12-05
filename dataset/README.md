@@ -165,3 +165,9 @@ No se aplican:
 ## Privacidad
 
 Los videos no muestran personas. En el fondo de algunos videos aparecen muebles y objetos de la sala donde se grabó.
+
+Los videos y los fotogramas extraídos no se publican en el repositorio (`data/` está excluida en `.gitignore`); solo se publican las etiquetas, los conteos y las figuras de resultados.
+
+Las capturas de la prueba en el teléfono (`results/phone/screenshots/`) muestran, en dos casos, una mano sobre el instrumento, sin rostros ni otros rasgos que identifiquen a la persona. Ninguna conserva metadatos EXIF ni ubicación GPS.
+
+La aplicación procesa la foto dentro del navegador: la imagen no se envía ni se guarda en ningún servidor.
