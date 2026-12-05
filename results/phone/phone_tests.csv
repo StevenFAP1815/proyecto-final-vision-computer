@@ -1,0 +1,28 @@
+capture,true_code,condition,app_result,confidence_pct,time_ms,used_for,notes
+obj04_luz-cal_1.jpeg,obj04,fondo claro,obj04,,,exactitud,
+WhatsApp 20.07.00 (3).jpeg,obj04,fondo claro,obj04,,,exactitud,
+obj06_luz-cal_1.jpeg,obj06,fondo claro,obj06,,,exactitud,
+WhatsApp 20.07.01 (2).jpeg,obj01,fondo claro,obj01,,,exactitud,
+obj06_luz-cal_2.jpeg,obj06,oclusión parcial con la mano,obj06,,,exactitud,
+obj06_luz-cal_4.jpeg,obj06,en la mano; fondo de baño,obj06,,,exactitud,
+obj03_luz-cal_1.jpeg,obj03,fondo claro,obj06,,,exactitud,error: confundido con el fórceps
+obj06_luz-cal_3.jpeg,obj06,oclusión casi total con la mano,obj04,,,exactitud,error: confundido con la perforadora
+obj02_luz-cal_1.jpeg,obj02,fondo claro,no reconocido,63.4,219,exactitud y tiempo,rechazado; predicción más probable obj02 (correcta); misma captura que obj01_luz-cal_1.jpeg
+obj05_luz-cal_1.jpeg,obj05,fondo claro,obj04,,,rechazo,desconocido aceptado como la perforadora
+obj07_luz-cal_1.jpeg,obj07,fondo claro,no reconocido,39.9,208,rechazo y tiempo,más probable obj01; misma captura que WhatsApp 20.07.01 (3)
+WhatsApp 20.07.02 (1).jpeg,obj07,fondo gris,no reconocido,63.3,220,rechazo y tiempo,más probable obj03
+WhatsApp 20.07.02 (2).jpeg,obj07,fondo de tela,no reconocido,58.1,216,rechazo y tiempo,más probable obj04
+WhatsApp 20.07.02.jpeg,obj07,fondo gris texturizado,no reconocido,62.1,245,rechazo y tiempo,más probable obj01
+WhatsApp 20.07.04 (1).jpeg,obj07,fondo claro,no reconocido,39.2,208,rechazo y tiempo,más probable obj06
+obj08_luz-cal_1.jpeg,obj08,fondo claro,no reconocido,55.7,,rechazo,
+obj08_luz-cal_2.jpeg,obj08,sobre la rodilla,obj02,,,rechazo,desconocido aceptado como la espátula para cera
+WhatsApp 20.06.56 (1).jpeg,,solo ficha,obj04,99.9,220,tiempo,
+WhatsApp 20.06.57 (1).jpeg,,solo ficha,obj04,99.9,241,tiempo,
+WhatsApp 20.07.00 (4).jpeg,,solo ficha,obj04,99.9,227,tiempo,
+WhatsApp 20.07.00.jpeg,,solo ficha,obj06,99.9,223,tiempo,
+WhatsApp 20.07.01 (1).jpeg,,solo ficha,obj06,93.0,201,tiempo,
+WhatsApp 20.07.01 (5).jpeg,,solo ficha,obj01,98.5,209,tiempo,
+WhatsApp 20.07.02 (3).jpeg,,solo ficha,obj06,95.7,210,tiempo,
+WhatsApp 20.07.03 (2).jpeg,,solo ficha,obj06,92.1,211,tiempo,
+WhatsApp 20.07.03 (4).jpeg,,solo ficha,obj02,90.0,208,tiempo,
+WhatsApp 20.07.03.jpeg,,solo ficha,obj04,98.2,215,tiempo,

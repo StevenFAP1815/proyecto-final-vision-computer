@@ -11,6 +11,7 @@ Todos los resultados de esta carpeta se obtienen con el conjunto de **prueba** (
 | `latency/` | `scripts/latency.py` y prueba en navegador | Tiempo de respuesta. |
 | `robustness/` | `scripts/robustness.py` | Exactitud ante cambios simulados de luz, ángulo y oclusión. |
 | `errors/` | `scripts/error_analysis.py` | Errores por clase y toma, ejemplos y mapas Grad-CAM. |
+| `phone/` | Prueba manual en el teléfono | Resultados de la aplicación publicada con los instrumentos físicos y capturas representativas. |
 
 ## 1. Clasificación de las cinco clases (302 imágenes)
 
@@ -73,8 +74,9 @@ Preprocesamiento más inferencia de una foto, sin contar la carga inicial:
 |---|---|---:|---:|
 | Portátil Intel i5-1135G7 | Python + ONNX Runtime 1.32 | 10,5 ms | 11,7 ms |
 | Portátil Intel i5-1135G7 | Chrome + ONNX Runtime Web 1.20.1 | 52 ms | 65 ms |
+| Teléfono Honor X7c | Chrome + ONNX Runtime Web 1.20.1 | 215 ms | máximo 245 ms |
 
-La primera inferencia en el navegador tarda unos 90–340 ms. La aplicación muestra el tiempo de cada análisis, lo que permite medirlo también en el teléfono.
+La primera inferencia en el navegador tarda unos 90–340 ms. En el teléfono, el tiempo se toma del valor que muestra la aplicación en 16 análisis (sección 7).
 
 ## 5. Robustez ante cambios simulados
 
@@ -115,3 +117,36 @@ Grad-CAM (`errors/gradcam_*.png`):
 - **Cintas de color:** la hipótesis de que el modelo usara el color de la cinta no se confirma en estos casos. obj05 tiene cinta rosada como obj03, y se confunde con obj04, la pinza sin cinta.
 
 `errors/errors_examples.png` muestra ocho errores representativos.
+
+## 7. Prueba con los instrumentos físicos en el teléfono
+
+La aplicación publicada se usó desde un teléfono Honor X7c (Chrome), con los ocho instrumentos físicos, luz cálida de interior y fondos que no aparecen en los videos: pared clara, superficie gris, tela, en la mano y sobre la pierna. Se tomaron 29 capturas de pantalla. Algunas muestran solo la parte inferior de la ficha (confianza y tiempo, sin la foto) y dos pares corresponden al mismo análisis. `phone/phone_tests.csv` registra cada captura, su instrumento real y el uso que se le dio. `phone/screenshots/` guarda seis capturas representativas.
+
+**Instrumentos de la aplicación** (9 fotos con el instrumento visible):
+
+| Resultado | Fotos | Detalle |
+|---|---:|---|
+| Ficha correcta | 6 | obj01, obj04 (2), obj06 (3), incluido el fórceps tapado en parte por una mano y sostenido en la mano en otra habitación |
+| Ficha incorrecta | 2 | obj03 → fórceps (obj06); fórceps tapado casi por completo → perforadora (obj04) |
+| «No reconocido» | 1 | obj02 (63,4 %; la clase más probable era la correcta) |
+
+Las capturas que muestran solo la ficha dan confianzas de 90,0–99,9 % en las fichas aceptadas.
+
+**Objetos desconocidos** (la respuesta correcta es «Producto no reconocido»):
+
+| Objeto | Fotos | Rechazadas | Aceptadas como |
+|---|---:|---:|---|
+| obj05 · Pinza portagrapas | 1 | 0 | obj04 |
+| obj07 · Arco de Young | 5 | **5** (39–63 %) | — |
+| obj08 · Explorador n.º 23 | 2 | 1 (55,7 %) | obj02 |
+| **Total** | **8** | **6** | |
+
+**Tiempo de análisis en el teléfono** (16 análisis distintos): mediana 215 ms, mínimo 201 ms, máximo 245 ms.
+
+**Lectura.** Con fondos y lugares nuevos, la aplicación identifica las dos pinzas grandes (obj04, obj06) y rechaza el arco de Young en todas las fotos. Los fallos repiten los patrones de la sección 2:
+
+- **Desconocidos parecidos a una clase.** La pinza portagrapas se acepta como perforadora y el explorador como espátula para cera. Ambos comparten la silueta de la clase con que se confunden (pinza articulada; mango delgado y recto con una punta curva). El modelo solo aprendió a separar las cinco clases entre sí: para él, cualquier imagen pertenece a una de ellas, y la softmax reparte la probabilidad solo entre esas cinco. Un objeto nuevo que se parece mucho a una clase recibe una confianza alta y supera el umbral. El arco de Young, con una forma de «U» distinta a todas, sí recibe confianzas bajas y se rechaza.
+- **Oclusión fuerte.** Con la mano tapando casi todo el fórceps, la ficha mostrada es incorrecta, coherente con la caída de exactitud ante oclusión de la sección 5.
+- **Instrumentos delgados.** El único rechazo y uno de los dos errores ocurren entre obj02 y obj03, el grupo de clases parecidas.
+
+Es una muestra pequeña y no planificada: confirma los patrones de las pruebas con el conjunto de prueba, pero no sustituye sus cifras.
