@@ -15,6 +15,7 @@ Aplicación web que, a partir de una fotografía tomada con la cámara del dispo
 | `src/` | Código compartido: configuración, preprocesamiento, aumento de datos, modelo e inferencia. |
 | `models/` | Modelo entrenado (PyTorch y ONNX), umbral y configuración de la aplicación. |
 | `results/` | Entrenamiento, umbral, métricas en prueba, línea base, latencia, robustez, análisis de errores y prueba en el teléfono. |
+| `report/` | Informe técnico e informe ejecutivo (PDF y Word) con sus figuras. |
 
 Cada carpeta tiene un README con el detalle. Los resultados principales están en [`results/README.md`](results/README.md).
 

@@ -24,3 +24,6 @@ Thumbs.db
 desktop.ini
 .vscode/
 .idea/
+
+# Archivo auxiliar del generador de informes
+report/figures/_dims.json
