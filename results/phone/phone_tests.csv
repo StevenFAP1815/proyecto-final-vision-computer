@@ -7,7 +7,7 @@ obj06_luz-cal_2.jpeg,obj06,oclusión parcial con la mano,obj06,,,exactitud,
 obj06_luz-cal_4.jpeg,obj06,en la mano; fondo de baño,obj06,,,exactitud,
 obj03_luz-cal_1.jpeg,obj03,fondo claro,obj06,,,exactitud,error: confundido con el fórceps
 obj06_luz-cal_3.jpeg,obj06,oclusión casi total con la mano,obj04,,,exactitud,error: confundido con la perforadora
-obj02_luz-cal_1.jpeg,obj02,fondo claro,no reconocido,63.4,219,exactitud y tiempo,rechazado; predicción más probable obj02 (correcta); misma captura que obj01_luz-cal_1.jpeg
+obj01_luz-cal_1.jpeg,obj02,fondo claro,no reconocido,63.4,219,exactitud y tiempo,rechazado; predicción más probable obj02 (correcta); archivo con nombre obj01 por error de etiquetado; la foto es de obj02
 obj05_luz-cal_1.jpeg,obj05,fondo claro,obj04,,,rechazo,desconocido aceptado como la perforadora
 obj07_luz-cal_1.jpeg,obj07,fondo claro,no reconocido,39.9,208,rechazo y tiempo,más probable obj01; misma captura que WhatsApp 20.07.01 (3)
 WhatsApp 20.07.02 (1).jpeg,obj07,fondo gris,no reconocido,63.3,220,rechazo y tiempo,más probable obj03
